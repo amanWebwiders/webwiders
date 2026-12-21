@@ -35,21 +35,22 @@
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-6 py-5 py-lg-0">
-                 <div class="section-title-area text-start">
-                        <div class="section-title">
-                            <div class="sub-title bg-color-2 wow fadeInUp">
-                                <span>OUR PRICING PLAN</span>
-                            </div>
-                            <h2 class="wow fadeInUp" data-wow-delay=".3s">
-                                Web And App <br><span>Development Pricing </span>
-                            </h2>
+                <div class="section-title-area text-start">
+                    <div class="section-title">
+                        <div class="sub-title bg-color-2 wow fadeInUp">
+                            <span>OUR PRICING PLAN</span>
                         </div>
+                        <h2 class="wow fadeInUp" data-wow-delay=".3s">
+                            Web And App <br><span>Development Pricing </span>
+                        </h2>
                     </div>
+                </div>
                 <p class="text-muted mb-4">
-                    Flexible pricing for web development, mobile apps, custom solutions, and ongoing maintenance.   
+                    Flexible pricing for web development, mobile apps, custom solutions, and ongoing maintenance.
                 </p>
                 <div class="d-flex gap-3">
-                    <a href="#" class="btn btn-primary btn-lg rounded-pill" data-bs-toggle="offcanvas" data-bs-target="#consultationOffcanvas">
+                    <a href="#" class="btn btn-primary btn-lg rounded-pill" data-bs-toggle="offcanvas"
+                        data-bs-target="#consultationOffcanvas">
                         Book Free Consultation →
                     </a>
                     <!-- <a href="#" class="btn btn-outline-primary btn-lg rounded-pill">
@@ -90,7 +91,8 @@
                 <h2 class="wow fadeInUp" data-wow-delay=".3s">
                     Mobile App Development Package
                 </h2>
-                <p class="text-muted mt-3 wow fadeInUp" data-wow-delay=".5s">Build high-performance cross-platform mobile applications using modern frameworks.</p>
+                <p class="text-muted mt-3 wow fadeInUp" data-wow-delay=".5s">Build high-performance cross-platform
+                    mobile applications using modern frameworks.</p>
             </div>
         </div>
         <div class="row g-4 align-items-stretch justify-content-center">
@@ -98,14 +100,15 @@
             <div class="col-lg-5 col-md-6">
                 <div class="pricing-card d-flex flex-column h-100">
                     <h3 class="plan-title mb-3">Flutter App Development</h3>
-                    
-                    <div class="mb-3">
-                        <span class="fs-4 fw-bold">Starting From $XXX</span>
-                    </div>
+
+                    <!-- <div class="mb-3">
+                        <span class="fs-5 fw-bold">Custom Quote</span>
+                    </div> -->
 
                     <button class="btn btn-danger btn-plan fw-bold mb-4" data-bs-toggle="offcanvas"
                         data-bs-target="#demoOffcanvas"
-                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Get Started</button>
+                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Custom
+                        Quote</button>
 
                     <hr class="mb-4">
 
@@ -124,14 +127,15 @@
             <div class="col-lg-5 col-md-6">
                 <div class="pricing-card d-flex flex-column h-100">
                     <h3 class="plan-title mb-3">React Native App Development</h3>
-                    
-                    <div class="mb-3">
-                        <span class="fs-4 fw-bold">Starting From $XXX</span>
-                    </div>
+
+                    <!-- <div class="mb-3">
+                        <span class="fs-5 fw-bold">Custom Quote</span>
+                    </div> -->
 
                     <button class="btn btn-danger btn-plan fw-bold mb-4" data-bs-toggle="offcanvas"
                         data-bs-target="#demoOffcanvas"
-                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Get Started</button>
+                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Custom
+                        Quote</button>
 
                     <hr class="mb-4">
 
@@ -146,6 +150,10 @@
                 </div>
             </div>
         </div>
+        <div class="text-center mt-5">
+            <p class="text-muted small fw-bold">Final price depends on features, integrations and timeline. Book a free
+                consultation for an exact quote.</p>
+        </div>
     </div>
 </section>
 
@@ -154,13 +162,14 @@
     <div class="container">
         <div class="section-title-area text-start">
             <div class="section-title pb-5">
-                  <div class="sub-title bg-color-2 wow fadeInUp">
+                <div class="sub-title bg-color-2 wow fadeInUp">
                     <span>Website Development</span>
                 </div>
                 <h2 class="wow fadeInUp" data-wow-delay=".3s">
                     Website Development
                 </h2>
-                <p class="text-muted mt-3 wow fadeInUp" data-wow-delay=".5s">Professional, responsive websites designed to meet different business and project requirements.</p>
+                <p class="text-muted mt-3 wow fadeInUp" data-wow-delay=".5s">Professional, responsive websites designed
+                    to meet different business and project requirements.</p>
             </div>
         </div>
         <div class="row g-4 align-items-stretch justify-content-center">
@@ -170,9 +179,11 @@
                     <h3 class="plan-title mb-3">Starter Website</h3>
                     <p class="plan-desc mb-4 fw-bold">Best for: Small businesses, startups & simple websites</p>
 
+
                     <button class="btn btn-danger btn-plan fw-bold mb-4" data-bs-toggle="offcanvas"
                         data-bs-target="#demoOffcanvas"
-                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Get Started</button>
+                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Custom
+                        Quote</button>
 
                     <hr class="mb-4">
                     <p class="small text-muted mb-3">Includes:</p>
@@ -199,7 +210,8 @@
 
                     <button class="btn btn-danger btn-plan fw-bold mb-4" data-bs-toggle="offcanvas"
                         data-bs-target="#demoOffcanvas"
-                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Get Started</button>
+                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Custom
+                        Quote</button>
 
                     <hr class="mb-4">
                     <p class="small text-muted mb-3">Includes:</p>
@@ -228,7 +240,8 @@
 
                     <button class="btn btn-danger btn-plan fw-bold mb-4" data-bs-toggle="offcanvas"
                         data-bs-target="#demoOffcanvas"
-                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Get Started</button>
+                        style="background-color: var(--primary-red); border-radius: 25px; max-width: max-content; padding: 8px 25px;">Custom
+                        Quote</button>
 
                     <hr class="mb-4">
                     <p class="small text-muted mb-3">Includes:</p>
@@ -257,7 +270,7 @@
     <div class="container">
         <div class="section-title-area text-start">
             <div class="section-title pb-5">
-                  <div class="sub-title bg-color-2 wow fadeInUp">
+                <div class="sub-title bg-color-2 wow fadeInUp">
                     <span>E-commerce Development</span>
                 </div>
                 <h2 class="wow fadeInUp" data-wow-delay=".3s">
@@ -283,7 +296,8 @@
                     <div class="mt-4">
                         <button class="btn btn-danger btn-plan fw-bold" data-bs-toggle="offcanvas"
                             data-bs-target="#demoOffcanvas"
-                            style="background-color: var(--primary-red); border-radius: 25px; padding: 8px 25px;">Get started</button>
+                            style="background-color: var(--primary-red); border-radius: 25px; padding: 8px 25px;">Get
+                            started</button>
                     </div>
                 </div>
             </div>
@@ -306,7 +320,8 @@
                     <div class="mt-4">
                         <button class="btn btn-danger btn-plan fw-bold" data-bs-toggle="offcanvas"
                             data-bs-target="#demoOffcanvas"
-                            style="background-color: var(--primary-red); border-radius: 25px; padding: 8px 25px;">Get started</button>
+                            style="background-color: var(--primary-red); border-radius: 25px; padding: 8px 25px;">Get
+                            started</button>
                     </div>
                 </div>
             </div>
@@ -329,7 +344,8 @@
                     <div class="mt-4">
                         <button class="btn btn-danger btn-plan fw-bold" data-bs-toggle="offcanvas"
                             data-bs-target="#demoOffcanvas"
-                            style="background-color: var(--primary-red); border-radius: 25px; padding: 8px 25px;">Get started</button>
+                            style="background-color: var(--primary-red); border-radius: 25px; padding: 8px 25px;">Get
+                            started</button>
                     </div>
                 </div>
             </div>
@@ -339,7 +355,8 @@
 
 <!-- Custom Web Application Development -->
 <section class="addons-section container section-padding" id="custom-web-app">
-    <h2 class="addons-title fs-2 fw-bold text-center mb-5" style="color: #2c3e50;">Custom Web Application Development</h2>
+    <h2 class="addons-title fs-2 fw-bold text-center mb-5" style="color: #2c3e50;">Custom Web Application Development
+    </h2>
     <div class="row justify-content-center">
         <div class="col-lg-8">
             <div class="addon-card p-5 shadow-sm" style="background: #ffffff; border-radius: 8px; border: none;">
@@ -367,7 +384,8 @@
                 <hr class="my-4">
                 <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
                     <h4 class="mb-0 fw-bold">Pricing: Custom Quote</h4>
-                    <a href="#" class="btn btn-danger rounded-pill px-4 py-2 fw-bold" style="background-color: var(--primary-red);">Discuss Your Project</a>
+                    <a href="#" class="btn btn-danger rounded-pill px-4 py-2 fw-bold"
+                        style="background-color: var(--primary-red);">Discuss Your Project</a>
                 </div>
             </div>
         </div>
@@ -379,25 +397,28 @@
     <div class="container">
         <div class="section-title-area text-start">
             <div class="section-title pb-5">
-                  <div class="sub-title bg-color-2 wow fadeInUp">
+                <div class="sub-title bg-color-2 wow fadeInUp">
                     <span>Development & Maintenance</span>
                 </div>
                 <h2 class="wow fadeInUp" data-wow-delay=".3s">Development & Maintenance Resources</h2>
                 <p class="text-muted mt-3 wow fadeInUp" data-wow-delay=".5s" style="max-width: 800px; margin: 0;">
-                    Flexible development and maintenance support for websites, web applications, mobile apps, APIs, and other digital products.
-                    Choose the level of technical support and dedicated development resources based on your ongoing requirements.
+                    Flexible development and maintenance support for websites, web applications, mobile apps, APIs, and
+                    other digital products.
+                    Choose the level of technical support and dedicated development resources based on your ongoing
+                    requirements.
                 </p>
             </div>
         </div>
         <div class="row g-4 align-items-stretch justify-content-center">
-            
+
             <!-- Card 1: Technical Audit -->
             <div class="col-lg-3 col-md-6">
                 <div class="pricing-card d-flex flex-column h-100 p-4">
                     <h4 class="plan-title mb-2">1. Technical Audit</h4>
                     <p class="text-muted fw-bold small mb-4">One-Time Assessment</p>
                     <ul class="feature-list flex-grow-1 small">
-                        <li><i class="fa-solid fa-caret-right text-danger"></i> Website / Web App / Mobile App Audit</li>
+                        <li><i class="fa-solid fa-caret-right text-danger"></i> Website / Web App / Mobile App Audit
+                        </li>
                         <li><i class="fa-solid fa-caret-right text-danger"></i> Performance Analysis</li>
                         <li><i class="fa-solid fa-caret-right text-danger"></i> Security Review</li>
                         <li><i class="fa-solid fa-caret-right text-danger"></i> Code Quality Review</li>
@@ -408,7 +429,8 @@
                         <li><i class="fa-solid fa-caret-right text-danger"></i> Detailed Audit Report</li>
                     </ul>
                     <div class="mt-4">
-                       <a href="<?= url('on-demand-hire') ?>" class="btn btn-outline-danger btn-plan fw-bold w-100 rounded-pill">Get an Audit</a>
+                        <a href="<?= url('on-demand-hire') ?>"
+                            class="btn btn-outline-danger btn-plan fw-bold w-100 rounded-pill">Get an Audit</a>
                     </div>
                 </div>
             </div>
@@ -430,7 +452,8 @@
                     <hr>
                     <p class="fw-bold small text-center mb-3">Minimum Commitment: 10 Hours / Week</p>
                     <div class="mt-auto">
-                        <a href="<?= url('on-demand-hire') ?>" class="btn btn-outline-danger btn-plan fw-bold w-100 rounded-pill">Hire a Resource</a>
+                        <a href="<?= url('on-demand-hire') ?>"
+                            class="btn btn-outline-danger btn-plan fw-bold w-100 rounded-pill">Hire a Resource</a>
                     </div>
                 </div>
             </div>
@@ -452,7 +475,9 @@
                     <hr>
                     <p class="fw-bold small text-center mb-3">Minimum Commitment: 25 Hours / Week</p>
                     <div class="mt-auto">
-                        <a href="<?= url('on-demand-hire') ?>" class="btn btn-danger btn-plan fw-bold w-100 rounded-pill" style="background-color: var(--primary-red);">Hire a Resource</a>
+                        <a href="<?= url('on-demand-hire') ?>"
+                            class="btn btn-danger btn-plan fw-bold w-100 rounded-pill"
+                            style="background-color: var(--primary-red);">Hire a Resource</a>
                     </div>
                 </div>
             </div>
@@ -475,14 +500,17 @@
                     <hr>
                     <p class="fw-bold small text-center mb-3">Dedicated Full-Time Commitment: 40 Hours / Week</p>
                     <div class="mt-auto">
-                        <a href="<?= url('on-demand-hire') ?>" class="btn btn-outline-danger btn-plan fw-bold w-100 rounded-pill">Hire a Resource</a>
+                        <a href="<?= url('on-demand-hire') ?>"
+                            class="btn btn-outline-danger btn-plan fw-bold w-100 rounded-pill">Hire a Resource</a>
                     </div>
                 </div>
             </div>
-            
+
         </div>
         <div class="text-center mt-5">
-            <p class="text-muted small fw-bold">Flexible Resource Allocation: Resources can support websites, web applications, mobile applications, backend systems, APIs, and other development requirements based on your project needs.</p>
+            <p class="text-muted small fw-bold">Flexible Resource Allocation: Resources can support websites, web
+                applications, mobile applications, backend systems, APIs, and other development requirements based on
+                your project needs.</p>
         </div>
     </div>
 </section>
@@ -490,21 +518,23 @@
 <!-- Custom Development Solutions -->
 <section class="addons-section container section-padding">
     <div class="container">
-         <div class="section-title-area text-start">
+        <div class="section-title-area text-start">
             <div class="section-title pb-5">
-                  <div class="sub-title bg-color-2 wow fadeInUp">
+                <div class="sub-title bg-color-2 wow fadeInUp">
                     <span>Custom Development</span>
                 </div>
                 <h2 class="wow fadeInUp" data-wow-delay=".3s">Custom Development Solutions</h2>
                 <p class="text-muted mt-3 wow fadeInUp" data-wow-delay=".5s" style="max-width: 800px; margin: 0;">
-                    Have a unique project or complex development requirement? Get a tailored solution built around your business goals, features, technology, and scalability needs.
+                    Have a unique project or complex development requirement? Get a tailored solution built around your
+                    business goals, features, technology, and scalability needs.
                 </p>
             </div>
         </div>
     </div>
     <div class="row justify-content-center">
         <div class="col-lg-12">
-            <div class="addon-card p-5 shadow-sm text-start" style="background: #f8f9fa; border-radius: 8px; border: none;">       
+            <div class="addon-card p-5 shadow-sm text-start"
+                style="background: #f8f9fa; border-radius: 8px; border: none;">
                 <div class="row text-start justify-content-center mb-5">
                     <div class="col-md-5">
                         <ul class="feature-list">
@@ -519,21 +549,28 @@
                         <ul class="feature-list">
                             <li><i class="fa-solid fa-caret-right text-danger me-2"></i> Marketplace Development</li>
                             <li><i class="fa-solid fa-caret-right text-danger me-2"></i> AI-Powered Applications</li>
-                            <li><i class="fa-solid fa-caret-right text-danger me-2"></i> API & Third-Party Integrations</li>
+                            <li><i class="fa-solid fa-caret-right text-danger me-2"></i> API & Third-Party Integrations
+                            </li>
                             <li><i class="fa-solid fa-caret-right text-danger me-2"></i> Enterprise Solutions</li>
-                            <li><i class="fa-solid fa-caret-right text-danger me-2"></i> Cloud & Backend Development</li>
+                            <li><i class="fa-solid fa-caret-right text-danger me-2"></i> Cloud & Backend Development
+                            </li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="p-4 rounded text-center" style="background-color:white;box-shadow: 0px 0px 10px #8080804a;">
                     <h4 class="mb-3 fw-bold">Pricing: Custom Quote</h4>
-                    <p class="text-muted small mb-4">Custom pricing is based on project scope, features, technology, integrations, complexity, and development requirements.</p>
-                    
+                    <p class="text-muted small mb-4">Custom pricing is based on project scope, features, technology,
+                        integrations, complexity, and development requirements.</p>
+
                     <h3 class="fw-bold mb-3">Get a Custom Quote</h3>
-                    <p class="text-muted mb-4">Have a Custom Development Requirement?<br>Tell us about your project, requirements, and goals. Our team will review your needs and provide a tailored development plan and estimate.</p>
-                    
-                    <a href="#" class="btn btn-danger rounded-pill px-5 py-3 fw-bold fs-6" style="background-color: var(--primary-red);" data-bs-toggle="offcanvas" data-bs-target="#consultationOffcanvas">Discuss Your Project</a>
+                    <p class="text-muted mb-4">Have a Custom Development Requirement?<br>Tell us about your project,
+                        requirements, and goals. Our team will review your needs and provide a tailored development plan
+                        and estimate.</p>
+
+                    <a href="#" class="btn btn-danger rounded-pill px-5 py-3 fw-bold fs-6"
+                        style="background-color: var(--primary-red);" data-bs-toggle="offcanvas"
+                        data-bs-target="#consultationOffcanvas">Discuss Your Project</a>
                 </div>
             </div>
         </div>
@@ -547,7 +584,8 @@
 <?php include 'includes/faq.php'; ?>
 
 <!-- OFFCANVAS FREE DEMO FORM (Right Side Panel) -->
-<div class="offcanvas offcanvas-end" tabindex="-1" id="demoOffcanvas" aria-labelledby="demoOffcanvasLabel" style="width: 500px; max-width: 100vw; ">
+<div class="offcanvas offcanvas-end" tabindex="-1" id="demoOffcanvas" aria-labelledby="demoOffcanvasLabel"
+    style="width: 500px; max-width: 100vw; ">
     <div class="offcanvas-header px-4 pt-4 pb-0">
         <button type="button" class="btn-close ms-auto" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
@@ -562,13 +600,16 @@
             <input type="hidden" name="product_name" value="Pricing Subscription Plan">
             <div class="row g-3">
                 <div class="col-md-6">
-                    <input type="text" name="first_name" class="form-control bg-white py-2" placeholder="First Name*" required>
+                    <input type="text" name="first_name" class="form-control bg-white py-2" placeholder="First Name*"
+                        required>
                 </div>
                 <div class="col-md-6">
-                    <input type="text" name="last_name" class="form-control bg-white py-2" placeholder="Last Name*" required>
+                    <input type="text" name="last_name" class="form-control bg-white py-2" placeholder="Last Name*"
+                        required>
                 </div>
                 <div class="col-md-6">
-                    <input type="text" name="company" class="form-control bg-white py-2" placeholder="Company Name*" required>
+                    <input type="text" name="company" class="form-control bg-white py-2" placeholder="Company Name*"
+                        required>
                 </div>
                 <div class="col-md-6">
                     <select name="employees" class="form-select bg-white text-muted py-2" required>
@@ -580,10 +621,12 @@
                     </select>
                 </div>
                 <div class="col-md-6">
-                    <input type="email" name="email" class="form-control bg-white py-2" placeholder="Email Address*" required>
+                    <input type="email" name="email" class="form-control bg-white py-2" placeholder="Email Address*"
+                        required>
                 </div>
                 <div class="col-md-6">
-                    <input type="tel" name="phone" class="form-control bg-white py-2" placeholder="Phone Number*" required>
+                    <input type="tel" name="phone" class="form-control bg-white py-2" placeholder="Phone Number*"
+                        required>
                 </div>
                 <div class="col-12">
                     <select name="country" class="form-select bg-white text-muted py-2">
@@ -611,11 +654,14 @@
                     </select>
                 </div>
                 <div class="col-12">
-                    <textarea name="message" class="form-control bg-white" rows="4" placeholder="Please provide additional information about your request."></textarea>
+                    <textarea name="message" class="form-control bg-white" rows="4"
+                        placeholder="Please provide additional information about your request."></textarea>
                 </div>
-                <?php require_once __DIR__ . '/includes/captcha-helper.php'; render_captcha_html(); ?>
+                <?php require_once __DIR__ . '/includes/captcha-helper.php';
+                render_captcha_html(); ?>
                 <div class="col-12 text-center mt-4">
-                    <button type="submit" class="btn fw-bold px-5 py-2 w-100" style="background-color: var(--primary-red, #ff0000); color: white; border-radius: 25px;">SUBMIT</button>
+                    <button type="submit" class="btn fw-bold px-5 py-2 w-100"
+                        style="background-color: var(--primary-red, #ff0000); color: white; border-radius: 25px;">SUBMIT</button>
                 </div>
                 <div class="col-12 text-center mt-2">
                     <small class="text-muted" style="font-size: 0.75rem;">This site is protected by reCAPTCHA.</small>

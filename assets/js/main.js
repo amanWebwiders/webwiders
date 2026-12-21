@@ -95,8 +95,8 @@
     //>> Why Choose Us Slider Start <<//
     if ($(".why-choose-slider").length > 0) {
       const whyChooseSlider = new Swiper(".why-choose-slider", {
-        spaceBetween: 30, 
-        speed: 1500, 
+        spaceBetween: 30,
+        speed: 1500,
         loop: true,
         autoplay: {
           delay: 3000,

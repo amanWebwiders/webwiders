@@ -72,8 +72,8 @@
                                     <p class="wow fadeInUp" data-wow-delay=".3s">We help startups,
                                         enterprises across industries build scalable digital solutions from custom
                                         software, web and mobile apps to AI-powered solutions and dedicated development
-                                        teams. With 10+ years of experience and 40+ in-house experts, we deliver
-                                        reliable technology solutions through flexible engagement models.
+                                        teams. With 11 years of experience and a team of 40+ in-house experts, we
+                                        deliver reliable technology solutions through flexible engagement models.
                                     </p>
 
                                     <div class="d-flex gap-3 justify-content-center flex-wrap">
@@ -102,22 +102,6 @@
 
                             </div>
 
-
-
-                            <!-- <div class="col-xl-5 col-lg-6">
-
-                                        <div class="hero-image">
-
-                                            <img src="assets/img/hero/hero-image-3.png" alt="img"
-                                                class="wow img-custom-anim-left" data-wow-duration="1.5s"
-                                                data-wow-delay="0.3s">
-
-
-
-                                        </div>
-
-                                    </div> -->
-
                         </div>
 
                     </div>
@@ -128,8 +112,7 @@
                         <span class="follow-label">Follow Us &mdash;</span>
                         <a href="https://www.facebook.com/WebWidersSoftwareSolutions">Facebook</a>
                         <span class="separator">|</span>
-                        <!-- <a href="#">YouTube</a>
-            <span class="separator">|</span> -->
+
                         <a href="https://www.instagram.com/webwiderstech/">Instagram</a>
                         <span class="separator">|</span>
                         <a href="https://www.linkedin.com/company/webwiderssoftwaresolutions/about/">LinkedIn</a>
@@ -150,128 +133,6 @@
 
 
 
-<!-- Service Section Start -->
-
-<!-- <section class="service-section fix section-padding">
-
-    <div class="left-shape float-bob-y">
-
-        <img src="assets/img/service/left-shape.png" alt="img">
-
-    </div>
-
-    <div class="right-shape">
-
-        <img src="assets/img/service/right-shape.png" alt="img">
-
-    </div>
-
-    <div class="bg-shape">
-
-        <img src="assets/img/service/bg-shape.png" alt="img">
-
-    </div>
-
-    <div class="container">
-
-        <div class="section-title-area">
-
-            <div class="section-title">
-
-                <div class="sub-title wow fadeInUp">
-
-                    <span>how it works</span>
-
-                </div>
-
-                <h2 class="wow fadeInUp w-50" data-wow-delay=".3s">
-
-                    Empowering businesses with cutting-edge technology solutions.
-
-                </h2>
-
-            </div>
-
-        </div>
-
-        <div class="row">
-
-            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
-
-                <div class="service-box-items">
-
-                    <div class="icon">
-
-                        <img src="assets/img/service/icon-1.png" alt="img">
-
-                    </div>
-
-                    <div class="content">
-
-                        <h4><a href="<?= url('service') ?>">Consultation & Planning</a></h4>
-
-                        <p>We begin by understanding your requirements, goals, and vision through detailed discussions.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-
-                <div class="service-box-items">
-
-                    <div class="icon">
-
-                        <img src="assets/img/service/icon-2.png" alt="img">
-
-                    </div>
-
-                    <div class="content">
-
-                        <h4><a href="<?= url('service') ?>">Design & Development</a></h4>
-
-                        <p>Our team creates prototypes and develops your solution with regular updates and feedback.</p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".7s">
-
-                <div class="service-box-items">
-
-                    <div class="icon">
-
-                        <img src="assets/img/service/icon-3.png" alt="img">
-
-                    </div>
-
-                    <div class="content">
-
-                        <h4><a href="<?= url('service') ?>">Launch & Support</a></h4>
-
-                        <p>We deploy your solution and provide ongoing maintenance and support services for your
-                            project.</p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section> -->
-
-
-
 <!-- Values Section Start -->
 <section class="value-section fix section-padding" id="value-section">
     <div class="value-shape">
@@ -281,8 +142,18 @@
         <img src="assets/img/value-shape-2.png" alt="img">
     </div>
     <div class="container">
-        <div class="section-title text-center wow fadeInUp" data-wow-delay=".3s">
-            <h2>Our Achievements</h2>
+        <div class="section-title-area d-flex flex-wrap justify-content-between align-items-end mb-5">
+            <div class="section-title mb-0">
+                <div class="sub-title bg-color-2 wow fadeInUp">
+                    <span>OUR Achievements</span>
+                </div>
+                <h2 class="wow fadeInUp" data-wow-delay=".3s">
+                    OUR Achievements
+                </h2>
+                <p class="section-title-desc wow fadeInUp" data-wow-delay=".4s">
+                    Trusted by clients across 25+ countries.
+                </p>
+            </div>
         </div>
         <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4 mt-4">
 
@@ -290,7 +161,7 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="10">0</span><br> Years</h3>
+                        <h3 class="project-text"><span class="counter">11</span><br> Years of Experience</h3>
                     </div>
                 </div>
             </div>
@@ -299,7 +170,7 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="500">0 </span>+<br> Projects</h3>
+                        <h3 class="project-text"><span class="counter">500+ </span><br> Projects Delivered</h3>
                     </div>
                 </div>
             </div>
@@ -308,7 +179,8 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="26">0</span><br> Countries</h3>
+                        <h3 class="project-text"><span class="counter" data-target="26">25+</span><br> Countries Served
+                        </h3>
                     </div>
                 </div>
             </div>
@@ -337,7 +209,7 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="14">0 </span>+<br> Inhouse Developer
+                        <h3 class="project-text"><span class="counter" data-target="14">40+ </span><br> In-house Experts
                         </h3>
                     </div>
                 </div>
@@ -347,8 +219,9 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="95">0 </span>%<br> Client Recommend
-                            us</h3>
+                        <h3 class="project-text"><span class="counter" data-target="95">95% </span><br> Client
+                            Recommendation
+                        </h3>
                     </div>
                 </div>
             </div>
@@ -357,56 +230,7 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="62">0 </span>+<br> Five star Rating
-                        </h3>
-                    </div>
-                </div>
-            </div>
-
-
-            <!-- Card 9 -->
-            <div class=" wow fadeInUp" data-wow-delay=".2s">
-                <div class="value-box-items">
-                    <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="100">0</span>+<br> Custom Software
-                        </h3>
-                    </div>
-                </div>
-            </div>
-
-
-            <!-- Card 10 -->
-            <div class=" wow fadeInUp" data-wow-delay=".2s">
-                <div class="value-box-items">
-                    <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="200">0</span><br> Mobile Apps</h3>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 11 -->
-            <div class=" wow fadeInUp" data-wow-delay=".2s">
-                <div class="value-box-items">
-                    <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="170">0</span><br> Web APPs</h3>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 12 -->
-            <div class=" wow fadeInUp" data-wow-delay=".2s">
-                <div class="value-box-items">
-                    <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="350">0 </span><br> Websites</h3>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 13 -->
-            <div class=" wow fadeInUp" data-wow-delay=".2s">
-                <div class="value-box-items">
-                    <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="82">0</span><br> Ecomme Websites
+                        <h3 class="project-text"><span class="counter" data-target="62">497+ </span><br> Client Reviews
                         </h3>
                     </div>
                 </div>
@@ -518,7 +342,7 @@
 
                             Webwiders is a global IT services and AI solutions company helping startups, enterprises,
                             and agencies across diverse industries transform ideas into innovative digital products.
-                            With over 10 years of experience, our team of 40+ in-house experts delivers custom software,
+                            With over 11 years of experience, our team of 40+ in-house experts delivers custom software,
                             AI-powered solutions, web applications, Web Development, mobile apps, and dedicated
                             development teams tailored to business needs. Whether you're launching a new product,
                             modernizing existing systems, or scaling your engineering team through flexible
@@ -531,8 +355,8 @@
 
                         <div class="main-button wow fadeInUp justify-content-start" data-wow-delay=".3s">
 
-                            <a href="<?= url('about') ?>"> <span class="theme-btn"> About us </span><span class="arrow-btn"><i
-                                        class="fa-solid fa-turn-up"></i></span></a>
+                            <a href="<?= url('about') ?>"> <span class="theme-btn"> About us </span><span
+                                    class="arrow-btn"><i class="fa-solid fa-turn-up"></i></span></a>
 
                         </div>
 
@@ -823,90 +647,6 @@
                     </div>
                 </div>
 
-                <!-- Second Set of Cards (Duplicated for Seamless Infinite Scrolling) -->
-                <div class="comm">
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Healthcare</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-industry"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Manufacturing</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-building"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Real Estate</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-utensils"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Food & Restaurant</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-truck-fast"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Logistics & Transportation</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-spa"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Beauty & Wellness</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-plane-departure"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Travel & Hospitality</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-cart-shopping"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">eCommerce & Retail</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">Education & eLearning</h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="marquee-card-item">
-                        <div class="value-box-items">
-                            <div class="icon"><i class="fa-solid fa-building-columns"></i></div>
-                            <div class="content">
-                                <h3 class="project-text">FinTech</h3>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
     </div>
@@ -1090,7 +830,8 @@
             <!-- United States -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/united_states.png'); ?>" alt="United States">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/united_states.png'); ?>"
+                            alt="United States">
                     </div>
                     <div class="content">
                         <h3 class="project-text">United States</h3>
@@ -1101,7 +842,8 @@
             <!-- Canada -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/canada.png'); ?>" alt="Canada">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/canada.png'); ?>"
+                            alt="Canada">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Canada</h3>
@@ -1124,7 +866,8 @@
             <!-- Germany -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/germany.png'); ?>" alt="Germany">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/germany.png'); ?>"
+                            alt="Germany">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Germany</h3>
@@ -1135,7 +878,8 @@
             <!-- Netherlands -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/netherlands.png'); ?>" alt="Netherlands">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/netherlands.png'); ?>"
+                            alt="Netherlands">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Netherlands</h3>
@@ -1146,7 +890,8 @@
             <!-- France -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/france.png'); ?>" alt="France">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/france.png'); ?>"
+                            alt="France">
                     </div>
                     <div class="content">
                         <h3 class="project-text">France</h3>
@@ -1157,7 +902,8 @@
             <!-- Switzerland -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/switzerland.png'); ?>" alt="Switzerland">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/switzerland.png'); ?>"
+                            alt="Switzerland">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Switzerland</h3>
@@ -1168,7 +914,8 @@
             <!-- Ireland -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/ireland.png'); ?>" alt="Ireland">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/ireland.png'); ?>"
+                            alt="Ireland">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Ireland</h3>
@@ -1179,7 +926,8 @@
             <!-- Sweden -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/sweden.png'); ?>" alt="Sweden">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/sweden.png'); ?>"
+                            alt="Sweden">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Sweden</h3>
@@ -1190,7 +938,8 @@
             <!-- Australia -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/australia.png'); ?>" alt="Australia">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/australia.png'); ?>"
+                            alt="Australia">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Australia</h3>
@@ -1201,7 +950,8 @@
             <!-- New Zealand -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/new-zealand.png'); ?>" alt="New Zealand">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/new-zealand.png'); ?>"
+                            alt="New Zealand">
                     </div>
                     <div class="content">
                         <h3 class="project-text">New Zealand</h3>
@@ -1212,7 +962,8 @@
             <!-- United Arab Emirates -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/uae.png'); ?>" alt="United Arab Emirates">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/uae.png'); ?>"
+                            alt="United Arab Emirates">
                     </div>
                     <div class="content">
                         <h3 class="project-text">United Arab Emirates</h3>
@@ -1223,7 +974,8 @@
             <!-- Saudi Arabia -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/saudi_arabia.png'); ?>" alt="Saudi Arabia">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/saudi_arabia.png'); ?>"
+                            alt="Saudi Arabia">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Saudi Arabia</h3>
@@ -1234,7 +986,8 @@
             <!-- Qatar -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/qatar.png'); ?>" alt="Qatar">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/qatar.png'); ?>"
+                            alt="Qatar">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Qatar</h3>
@@ -1245,7 +998,8 @@
             <!-- Kuwait -->
             <div class="marquee-card-item new-marquee-card-item">
                 <div class="value-box-items">
-                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/kuwait.png'); ?>" alt="Kuwait">
+                    <div class="icon country-flag"><img src="<?php echo asset('/images/flag/kuwait.png'); ?>"
+                            alt="Kuwait">
                     </div>
                     <div class="content">
                         <h3 class="project-text">Kuwait</h3>
@@ -1269,14 +1023,13 @@
                 <div class="sub-title wow fadeInUp">
                     <span>Products</span>
                 </div>
-
                 <h2 class="wow fadeInUp" data-wow-delay=".3s">Our Products</h2>
             </div>
 
-            <!-- <div class="main-button wow fadeInUp" data-wow-delay=".5s">
+            <div class="main-button wow fadeInUp" data-wow-delay=".5s">
                 <a href="<?= url('products') ?>"> <span class="theme-btn"> See All </span><span class="arrow-btn"><i
                             class="fa-solid fa-turn-up"></i></span></a>
-            </div> -->
+            </div>
 
         </div>
     </div>
@@ -1315,8 +1068,7 @@
                                 scheduling, medical records, billing, inventory, and hospital operations through a
                                 centralized digital platform.</p>
                         </div>
-                        <a href="<?= url('health-erp') ?>" class="icon"><i
-                                class="fa-solid fa-arrow-right"></i></a>
+                        <a href="<?= url('health-erp') ?>" class="icon"><i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
@@ -1347,14 +1099,11 @@
         </div>
     </div>
 
-    <div class="container">
+    <!-- <div class="container">
         <div class="row g-4">
-
-            <!-- Video 1 -->
             <div class="col-lg-6 col-md-6">
                 <div class="case-studies-card-items mt-0"
                     style="padding: 0; background: transparent; box-shadow: none;">
-                    <!-- Responsive Video Wrapper -->
                     <div class="video-wrapper"
                         style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
                         <iframe src="https://www.youtube.com/embed/d6UoL9XGy3o"
@@ -1364,12 +1113,9 @@
                     </div>
                 </div>
             </div>
-
-            <!-- Video 2 -->
             <div class="col-lg-6 col-md-6">
                 <div class="case-studies-card-items mt-0"
                     style="padding: 0; background: transparent; box-shadow: none;">
-                    <!-- Responsive Video Wrapper -->
                     <div class="video-wrapper"
                         style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
                         <iframe src="https://www.youtube.com/embed/MCwzjFcZWpE"
@@ -1381,7 +1127,7 @@
             </div>
 
         </div>
-    </div>
+    </div> -->
 
 
     <!-- Testimonial Section Start -->
@@ -1396,7 +1142,13 @@
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
                                             <p>
-                                                I had an excellent experience working with Webwiders. Their team is highly professional, skilled, reliable, and attentive to detail. They understood our requirements clearly, communicated effectively, and remained responsive and committed throughout the project. I truly appreciate their dedication to delivering high-quality work and would strongly recommend Webwiders to anyone looking for a trustworthy and capable technology partner.
+                                                I had an excellent experience working with Webwiders. Their team is
+                                                highly professional, skilled, reliable, and attentive to detail. They
+                                                understood our requirements clearly, communicated effectively, and
+                                                remained responsive and committed throughout the project. I truly
+                                                appreciate their dedication to delivering high-quality work and would
+                                                strongly recommend Webwiders to anyone looking for a trustworthy and
+                                                capable technology partner.
 
                                             </p>
                                             <div class="client-info">
@@ -1404,19 +1156,19 @@
                                                     <img src="<?php echo asset('/images/flag/canada.png'); ?>" alt="img"
                                                         class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Ayma</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Ayma</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1427,89 +1179,34 @@
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
                                             <p>
-                                                Webwiders did an outstanding job on my project from start to finish. Their technical expertise is exceptional, and the team demonstrated a deep understanding of our requirements while delivering a high-quality solution. They communicated clearly throughout the project, were responsive to feedback, and approached every challenge with professionalism and confidence. I truly appreciated their dedication and commitment to excellence. I would definitely work with Webwiders again on future projects and highly recommend them to anyone looking for a reliable and skilled technology partner.
+                                                Webwiders did an outstanding job on my project from start to finish.
+                                                Their technical expertise is exceptional, and the team demonstrated a
+                                                deep understanding of our requirements while delivering a high-quality
+                                                solution. They communicated clearly throughout the project, were
+                                                responsive to feedback, and approached every challenge with
+                                                professionalism and confidence. I truly appreciated their dedication and
+                                                commitment to excellence. I would definitely work with Webwiders again
+                                                on future projects and highly recommend them to anyone looking for a
+                                                reliable and skilled technology partner.
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>August</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>August</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
-                                            </div>
-                                            <div class="icon">
-                                                <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                     <div class="swiper-slide">
-                                        <div class="testimonial-card-items">
-                                            <p>
-                                                I would highly recommend the team for website development. The team has a depth of knowledge, skills, and abilities that make them subject matter experts when it comes to developing a website to protect sensitive patient data. Each request I made, they responded quickly and addressed my concerns. 5-Star website development team!
-
-                                            </p>
-                                            <div class="client-info">
-                                                <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>" alt="img"
-                                                        class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Shawn</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                    </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
-                                            </div>
-                                            <div class="icon">
-                                                <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                     <div class="swiper-slide">
-                                        <div class="testimonial-card-items">
-                                            <p>
-                                                The team exceeded my expectations! They were professional, patient, and took the time to educate me throughout the entire process. Their communication was excellent, and they worked diligently to create a fantastic Dallas Vibez app and website. Their attention to detail and commitment to quality were outstanding. I highly recommend the team to anyone looking for a talented, reliable development team. Thank you for bringing my vision to life!
-
-
-                                            </p>
-                                            <div class="client-info">
-                                                <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>" alt="img"
-                                                        class="img-fluid">
-                                                </div>
-                                               <div>
-                                                <h6>Nita</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                    </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1520,28 +1217,31 @@
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
                                             <p>
-                                                The team is an amazing professional, always delivering the task at hand. They are committed to customer service and will make as many changes as needed to make a customer happy.
-
+                                                I would highly recommend the team for website development. The team has
+                                                a depth of knowledge, skills, and abilities that make them subject
+                                                matter experts when it comes to developing a website to protect
+                                                sensitive patient data. Each request I made, they responded quickly and
+                                                addressed my concerns. 5-Star website development team!
 
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Edison Luiz</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Shawn</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1549,10 +1249,88 @@
                                         </div>
                                     </div>
 
-                                     <div class="swiper-slide">
+                                    <div class="swiper-slide">
                                         <div class="testimonial-card-items">
                                             <p>
-                                                My company needed a refactor of the mobile designs to export them for desktop. Shweta and her team took this job very professionally and within 2 weeks and some rounds of iteration they were able to do the job on record timelines and quality. The quality of the designs was good, the communication was good, and the team really took the feedback of each iteration very seriously and mindfully. I'll work again in the future with the team.
+                                                The team exceeded my expectations! They were professional, patient, and
+                                                took the time to educate me throughout the entire process. Their
+                                                communication was excellent, and they worked diligently to create a
+                                                fantastic Dallas Vibez app and website. Their attention to detail and
+                                                commitment to quality were outstanding. I highly recommend the team to
+                                                anyone looking for a talented, reliable development team. Thank you for
+                                                bringing my vision to life!
+
+
+                                            </p>
+                                            <div class="client-info">
+                                                <div class="client-img">
+                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>"
+                                                        alt="img" class="img-fluid">
+                                                </div>
+                                                <div>
+                                                    <h6>Nita</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="icon">
+                                                <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-slide">
+                                        <div class="testimonial-card-items">
+                                            <p>
+                                                The team is an amazing professional, always delivering the task at hand.
+                                                They are committed to customer service and will make as many changes as
+                                                needed to make a customer happy.
+
+
+                                            </p>
+                                            <div class="client-info">
+                                                <div class="client-img">
+                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>"
+                                                        alt="img" class="img-fluid">
+                                                </div>
+                                                <div>
+                                                    <h6>Edison Luiz</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="icon">
+                                                <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-slide">
+                                        <div class="testimonial-card-items">
+                                            <p>
+                                                My company needed a refactor of the mobile designs to export them for
+                                                desktop. Shweta and her team took this job very professionally and
+                                                within 2 weeks and some rounds of iteration they were able to do the job
+                                                on record timelines and quality. The quality of the designs was good,
+                                                the communication was good, and the team really took the feedback of
+                                                each iteration very seriously and mindfully. I'll work again in the
+                                                future with the team.
 
 
                                             </p>
@@ -1561,19 +1339,19 @@
                                                     <img src="<?php echo asset('/images/flag/spain.png'); ?>" alt="img"
                                                         class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Delfin</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Delfin</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1581,31 +1359,35 @@
                                         </div>
                                     </div>
 
-                                     <div class="swiper-slide">
+                                    <div class="swiper-slide">
                                         <div class="testimonial-card-items">
                                             <p>
-                                                The team has become an integral part of our process for web and app development. We've been working together for three years now and I appreciate the promptness and high competence of their responses. Our website and app have become increasingly sophisticated during this time and we rely on the team to make it all work.
+                                                The team has become an integral part of our process for web and app
+                                                development. We've been working together for three years now and I
+                                                appreciate the promptness and high competence of their responses. Our
+                                                website and app have become increasingly sophisticated during this time
+                                                and we rely on the team to make it all work.
 
 
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Sanford</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Sanford</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1617,28 +1399,34 @@
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
                                             <p>
-                                                Highly recommended! The team delivered exactly what I envisioned for my website. They handled everything from SEO optimization to layout design with high professionalism. Communication was seamless, and they were always willing to go the extra mile to fix even the smallest details. As a beginner, I really appreciated their patience—they even recorded screen instructions to help me manage the backend. They were very helpful in guiding me through the WordPress backend.
+                                                Highly recommended! The team delivered exactly what I envisioned for my
+                                                website. They handled everything from SEO optimization to layout design
+                                                with high professionalism. Communication was seamless, and they were
+                                                always willing to go the extra mile to fix even the smallest details. As
+                                                a beginner, I really appreciated their patience—they even recorded
+                                                screen instructions to help me manage the backend. They were very
+                                                helpful in guiding me through the WordPress backend.
 
 
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/united_states.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Wenji</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Wenji</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1649,7 +1437,12 @@
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
                                             <p>
-                                                We had a very satisfactory experience working with the team. The project was delivered on time and met all our expectations in terms of quality and execution. Communication throughout the process was excellent. They were responsive, clear, and proactive in addressing questions and providing updates. Their professionalism and organization made the collaboration smooth and efficient from start to finish.
+                                                We had a very satisfactory experience working with the team. The project
+                                                was delivered on time and met all our expectations in terms of quality
+                                                and execution. Communication throughout the process was excellent. They
+                                                were responsive, clear, and proactive in addressing questions and
+                                                providing updates. Their professionalism and organization made the
+                                                collaboration smooth and efficient from start to finish.
 
 
 
@@ -1659,19 +1452,19 @@
                                                     <img src="<?php echo asset('/images/flag/spain.png'); ?>" alt="img"
                                                         class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Jose Maria</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Jose Maria</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1681,27 +1474,33 @@
 
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>Outstanding experience from start to finish. The team delivered the website exactly according to the brief, with excellent attention to detail and a clean, professional design. Communication was clear and proactive throughout the project, and all revisions were handled quickly and efficiently. The project was completed on time and exceeded expectations. I would highly recommend their services and look forward to working with the team again.
+                                            <p>Outstanding experience from start to finish. The team delivered the
+                                                website exactly according to the brief, with excellent attention to
+                                                detail and a clean, professional design. Communication was clear and
+                                                proactive throughout the project, and all revisions were handled quickly
+                                                and efficiently. The project was completed on time and exceeded
+                                                expectations. I would highly recommend their services and look forward
+                                                to working with the team again.
 
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/south-africa.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/south-africa.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Mikovhe</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Mikovhe</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1711,28 +1510,35 @@
 
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>The team completed the project successfully. But more importantly, they explained how things would work, how to correct things, and how to navigate, and they went above and beyond. They explain everything in detail, and if you don’t understand, they find a way to help you understand. They are very responsive to changes and communication. I will 100% be requesting work from the team in the future. They aren’t just freelancers looking for work; they actually care about the purpose and the client.
+                                            <p>The team completed the project successfully. But more importantly, they
+                                                explained how things would work, how to correct things, and how to
+                                                navigate, and they went above and beyond. They explain everything in
+                                                detail, and if you don’t understand, they find a way to help you
+                                                understand. They are very responsive to changes and communication. I
+                                                will 100% be requesting work from the team in the future. They aren’t
+                                                just freelancers looking for work; they actually care about the purpose
+                                                and the client.
 
 
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/united_kingdom.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/united_kingdom.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Darry</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Darry</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1740,89 +1546,33 @@
                                         </div>
                                     </div>
 
-                                     <div class="swiper-slide">
+
+                                    <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>The team has been a pleasure to work with throughout our app development journey. They are responsive, reliable, and always willing to implement changes and improvements, even when our requirements evolved during the project. Communication has been smooth, and they always made sure to understand our ideas before implementing them. We are still working together, and I truly appreciate their commitment and professionalism. I highly recommend the team.
-
-
-                                            </p>
-                                            <div class="client-info">
-                                                <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/switzerland.png'); ?>" alt="img"
-                                                        class="img-fluid">
-                                                </div>
-                                               <div>
-                                                <h6>Jelena</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                    </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
-                                            </div>
-                                            <div class="icon">
-                                                <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                     <div class="swiper-slide">
-                                        <div class="testimonial-card-items">
-                                            <p>My project was complex, and my expectations were high. After a long process, marked by both successes and a few challenging moments, I can say that the team made a real contribution to my product development and business progress. They have shown innovation, solid skills, and fair, transparent pricing.
+                                            <p>My project was complex, and my expectations were high. After a long
+                                                process, marked by both successes and a few challenging moments, I can
+                                                say that the team made a real contribution to my product development and
+                                                business progress. They have shown innovation, solid skills, and fair,
+                                                transparent pricing.
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
                                                     <img src="<?php echo asset('/images/flag/israel.png'); ?>" alt="img"
                                                         class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Avsha</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Avsha</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
-                                            </div>
-                                            <div class="icon">
-                                                <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                     <div class="swiper-slide">
-                                        <div class="testimonial-card-items">
-                                            <p>The team has been a pleasure to work with throughout our app development journey. They are responsive, reliable, and always willing to implement changes and improvements, even when our requirements evolved during the project. Communication has been smooth, and they always made sure to understand our ideas before implementing them. We are still working together, and I truly appreciate their commitment and professionalism. I highly recommend the team.
-
-                                            </p>
-                                            <div class="client-info">
-                                                <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/switzerland.png'); ?>" alt="img"
-                                                        class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Jelena</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                    </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1832,28 +1582,33 @@
 
                                     <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>Working with the team on my project was a great experience. Communication was clear and professional, and they were always responsive to feedback and revisions. The final website looks clean, modern, and functional. They handled a complex project well and showed good attention to detail throughout the process. I would recommend working with the team.
-
+                                            <p>The team has been a pleasure to work with throughout our app development
+                                                journey. They are responsive, reliable, and always willing to implement
+                                                changes and improvements, even when our requirements evolved during the
+                                                project. Communication has been smooth, and they always made sure to
+                                                understand our ideas before implementing them. We are still working
+                                                together, and I truly appreciate their commitment and professionalism. I
+                                                highly recommend the team.
 
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/colombia.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/switzerland.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Angie Paola</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Jelena</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1861,9 +1616,49 @@
                                         </div>
                                     </div>
 
-                                     <div class="swiper-slide">
+                                    <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>The quality of the team's work is excellent, both in terms of technical skills and design. They managed to develop a smooth, user-friendly app and handled every challenge quickly and efficiently. Communication was always clear and timely, which made the whole process incredibly easy and stress-free. I am extremely satisfied with the final result, and I definitely plan to work with the team again for future projects.
+                                            <p>Working with the team on my project was a great experience. Communication
+                                                was clear and professional, and they were always responsive to feedback
+                                                and revisions. The final website looks clean, modern, and functional.
+                                                They handled a complex project well and showed good attention to detail
+                                                throughout the process. I would recommend working with the team.
+
+
+                                            </p>
+                                            <div class="client-info">
+                                                <div class="client-img">
+                                                    <img src="<?php echo asset('/images/flag/colombia.png'); ?>"
+                                                        alt="img" class="img-fluid">
+                                                </div>
+                                                <div>
+                                                    <h6>Angie Paola</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="icon">
+                                                <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-slide">
+                                        <div class="testimonial-card-items">
+                                            <p>The quality of the team's work is excellent, both in terms of technical
+                                                skills and design. They managed to develop a smooth, user-friendly app
+                                                and handled every challenge quickly and efficiently. Communication was
+                                                always clear and timely, which made the whole process incredibly easy
+                                                and stress-free. I am extremely satisfied with the final result, and I
+                                                definitely plan to work with the team again for future projects.
 
 
 
@@ -1873,19 +1668,19 @@
                                                     <img src="<?php echo asset('/images/flag/Italy.png'); ?>" alt="img"
                                                         class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Luca</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Luca</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1894,29 +1689,35 @@
                                     </div>
 
 
-                                      <div class="swiper-slide">
+                                    <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>Working with the team on my art website was an absolute pleasure. They took the time to truly understand my vision and carefully translated that concept into a beautiful, functional reality. Their attention to detail, creativity, and professionalism were evident in every step of the process. The final website exceeded my expectations — it’s not just visually stunning, but also perfectly aligned with the soul and purpose of my gallery. I would highly recommend the team.
+                                            <p>Working with the team on my art website was an absolute pleasure. They
+                                                took the time to truly understand my vision and carefully translated
+                                                that concept into a beautiful, functional reality. Their attention to
+                                                detail, creativity, and professionalism were evident in every step of
+                                                the process. The final website exceeded my expectations — it’s not just
+                                                visually stunning, but also perfectly aligned with the soul and purpose
+                                                of my gallery. I would highly recommend the team.
 
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/new-zealand.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/new-zealand.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Kumbirayi Kennedy</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Kumbirayi Kennedy</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1924,28 +1725,33 @@
                                         </div>
                                     </div>
 
-                                     <div class="swiper-slide">
+                                    <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>I had an incredible experience working with the team. They took their time to understand our vision and translated it into a beautifully designed, fully functional website. Their communication was prompt, creativity was impressive, and they delivered everything on time. I highly recommend the team to anyone looking for a reliable and talented web design team.
+                                            <p>I had an incredible experience working with the team. They took their
+                                                time to understand our vision and translated it into a beautifully
+                                                designed, fully functional website. Their communication was prompt,
+                                                creativity was impressive, and they delivered everything on time. I
+                                                highly recommend the team to anyone looking for a reliable and talented
+                                                web design team.
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
-                                                    <img src="<?php echo asset('/images/flag/new-zealand.png'); ?>" alt="img"
-                                                        class="img-fluid">
+                                                    <img src="<?php echo asset('/images/flag/new-zealand.png'); ?>"
+                                                        alt="img" class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Mwashuhwa</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Mwashuhwa</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -1953,28 +1759,32 @@
                                         </div>
                                     </div>
 
-                                     <div class="swiper-slide">
+                                    <div class="swiper-slide">
                                         <div class="testimonial-card-items">
-                                            <p>We are very pleased with the results of the work performed by the team. Everything was within the budget and specifications. We had very quick and good communication throughout the project, and everything went great. We thank the team very much for the good work and will recommend them to everyone.
+                                            <p>We are very pleased with the results of the work performed by the team.
+                                                Everything was within the budget and specifications. We had very quick
+                                                and good communication throughout the project, and everything went
+                                                great. We thank the team very much for the good work and will recommend
+                                                them to everyone.
                                             </p>
                                             <div class="client-info">
                                                 <div class="client-img">
                                                     <img src="<?php echo asset('/images/flag/norway.png'); ?>" alt="img"
                                                         class="img-fluid">
                                                 </div>
-                                               <div>
-                                                <h6>Bjørn</h6>
-                                                <div class="d-flex align-items-center gap-2">
-                                                     <div class="star">
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
-                                                        <i class="fa-solid fa-star"></i>
+                                                <div>
+                                                    <h6>Bjørn</h6>
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                            <i class="fa-solid fa-star"></i>
+                                                        </div>
+                                                        <span class="fw-bold">5.0</span>
                                                     </div>
-                                                    <span class="fw-bold">5.0</span>
-                                                 </div>
-                                               </div>
+                                                </div>
                                             </div>
                                             <div class="icon">
                                                 <img src="<?php echo asset('/img/testimonial/quote.png'); ?>" alt="img">
@@ -2016,10 +1826,10 @@
                     Our Projects
                 </h2>
             </div>
-            <!-- <div class="main-button wow fadeInUp" data-wow-delay=".5s">
-                <a href="<?= url('about') ?>"> <span class="theme-btn"> EXPLORE MORE </span><span class="arrow-btn"><i
+            <div class="main-button wow fadeInUp" data-wow-delay=".5s">
+                <a href="<?= url('project') ?>"> <span class="theme-btn"> EXPLORE MORE </span><span class="arrow-btn"><i
                             class="fa-solid fa-turn-up"></i></span></a>
-            </div> -->
+            </div>
         </div>
     </div>
     <div class="container">
@@ -2028,14 +1838,17 @@
             <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".1s">
                 <div class="case-studies-card-items mt-0">
                     <div class="thumb">
-                        <img decoding="async" src="assets/img/case-studies/aliadoai1.png" alt="AI Productivity Platform">
+                        <img decoding="async" src="assets/img/case-studies/aliadoai1.png"
+                            alt="AI Productivity Platform">
                     </div>
                     <div class="content">
                         <div class="title">
                             <h3>
                                 <a href="<?= url('aliado-ai') ?>">AI Productivity Platform</a>
                             </h3>
-                            <p>An AI-powered SaaS platform that automates scheduling, reminders, payments, invoicing, and client communication, enabling independent professionals to focus on serving their clients.</p>
+                            <p>An AI-powered SaaS platform that automates scheduling, reminders, payments, invoicing,
+                                and client communication, enabling independent professionals to focus on serving their
+                                clients.</p>
                         </div>
                         <a href="<?= url('aliado-ai') ?>" class="icon"><i class="fa-solid fa-arrow-right"></i></a>
                     </div>
@@ -2046,14 +1859,17 @@
             <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
                 <div class="case-studies-card-items mt-0">
                     <div class="thumb">
-                        <img decoding="async" src="assets/img/case-studies/inatlantis1.png" alt="Live Language Exchange">
+                        <img decoding="async" src="assets/img/case-studies/inatlantis1.png"
+                            alt="Live Language Exchange">
                     </div>
                     <div class="content">
                         <div class="title">
                             <h3>
                                 <a href="<?= url('live-language') ?>">Live Language Exchange</a>
                             </h3>
-                            <p>A live language exchange platform that matches learners with native speakers based on language pairs and discussion topics, making language practice interactive and engaging.</p>
+                            <p>A live language exchange platform that matches learners with native speakers based on
+                                language pairs and discussion topics, making language practice interactive and engaging.
+                            </p>
                         </div>
                         <a href="<?= url('live-language') ?>" class="icon"><i class="fa-solid fa-arrow-right"></i></a>
                     </div>
@@ -2071,7 +1887,9 @@
                             <h3>
                                 <a href="<?= url('smart-taxi') ?>">Smart Taxi Booking</a>
                             </h3>
-                            <p>A feature-rich ride booking app that enables users to book or schedule rides, track drivers in real time, choose vehicle types, and make secure payments for a seamless travel experience.</p>
+                            <p>A feature-rich ride booking app that enables users to book or schedule rides, track
+                                drivers in real time, choose vehicle types, and make secure payments for a seamless
+                                travel experience.</p>
                         </div>
                         <a href="<?= url('smart-taxi') ?>" class="icon"><i class="fa-solid fa-arrow-right"></i></a>
                     </div>
@@ -2082,14 +1900,17 @@
             <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
                 <div class="case-studies-card-items mt-0">
                     <div class="thumb">
-                        <img decoding="async" src="assets/img/case-studies/meet-zane.png" alt="AI Mental Wellness Platform">
+                        <img decoding="async" src="assets/img/case-studies/meet-zane.png"
+                            alt="AI Mental Wellness Platform">
                     </div>
                     <div class="content">
                         <div class="title">
                             <h3>
                                 <a href="<?= url('meetzane') ?>">AI Mental Wellness Platform</a>
                             </h3>
-                            <p>An AI-powered mental wellness companion that provides personalized, judgment-free conversations using evidence-based therapeutic techniques to support emotional well-being and self-growth.</p>
+                            <p>An AI-powered mental wellness companion that provides personalized, judgment-free
+                                conversations using evidence-based therapeutic techniques to support emotional
+                                well-being and self-growth.</p>
                         </div>
                         <a href="<?= url('meetzane') ?>" class="icon"><i class="fa-solid fa-arrow-right"></i></a>
                     </div>
@@ -2105,16 +1926,18 @@
                     <div class="content">
                         <div class="title">
                             <h3>
-                                <a href="<?= url('her-stay') ?>">HerStay — Women-First Travel & Accommodation Platform</a>
+                                <a href="<?= url('her-stay') ?>">HerStay — Women-First Travel & Accommodation
+                                    Platform</a>
                             </h3>
-                            <p>A women-first travel platform that helps female travelers connect, find stays, match with compatible companions, and explore the world through a trusted community.</p>
+                            <p>A women-first travel platform that helps female travelers connect, find stays, match with
+                                compatible companions, and explore the world through a trusted community.</p>
                         </div>
                         <a href="<?= url('her-stay') ?>" class="icon"><i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
 
-             <!-- Project 6: Her stay -->
+            <!-- Project 6: Her stay -->
             <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
                 <div class="case-studies-card-items mt-0">
                     <div class="thumb">
@@ -2125,7 +1948,10 @@
                             <h3>
                                 <a href="<?= url('list-it') ?>">ListIt – A Smarter Way to Buy & Sell Online</a>
                             </h3>
-                            <p>ListIt is a modern online classified marketplace that connects buyers and sellers through an intuitive platform. Users can create and manage listings, discover products and services by category and location, communicate with sellers, and find relevant opportunities through powerful search and filtering.</p>
+                            <p>ListIt is a modern online classified marketplace that connects buyers and sellers through
+                                an intuitive platform. Users can create and manage listings, discover products and
+                                services by category and location, communicate with sellers, and find relevant
+                                opportunities through powerful search and filtering.</p>
                         </div>
                         <a href="<?= url('list-it') ?>" class="icon"><i class="fa-solid fa-arrow-right"></i></a>
                     </div>
@@ -2215,69 +2041,74 @@ if (isset($pdo) && $pdo) {
 }
 ?>
 <?php if (!empty($homeBlogs)): ?>
-<section class="news-section section-padding section-bg bg-white">
-    <div class="left-shape">
-        <!-- <img src="assets/img/news/left-shape.png" alt="img"> -->
-    </div>
-    <div class="container">
-        <div class="section-title-area">
-            <div class="section-title">
-                <div class="sub-title wow fadeInUp">
-                    <span>Blog</span>
+    <section class="news-section section-padding section-bg bg-white">
+        <div class="left-shape">
+            <!-- <img src="assets/img/news/left-shape.png" alt="img"> -->
+        </div>
+        <div class="container">
+            <div class="section-title-area">
+                <div class="section-title">
+                    <div class="sub-title wow fadeInUp">
+                        <span>Blog</span>
+                    </div>
+
+                    <h2 class="wow fadeInUp" data-wow-delay=".3s">Latest Blogs</h2>
+                    <p class="section-title-desc wow fadeInUp" data-wow-delay=".4s">
+                        Stay updated with the latest trends, technology insights, industry best practices, and expert
+                        guidance on AI, software development, web technologies, mobile apps, and digital transformation.
+                        Explore practical resources designed to help businesses make informed technology decisions.
+                    </p>
                 </div>
 
-                <h2 class="wow fadeInUp" data-wow-delay=".3s">Latest Blogs</h2>
-                <p class="section-title-desc wow fadeInUp" data-wow-delay=".4s">
-                    Stay updated with the latest trends, technology insights, industry best practices, and expert
-                    guidance on AI, software development, web technologies, mobile apps, and digital transformation.
-                    Explore practical resources designed to help businesses make informed technology decisions.
-                </p>
-            </div>
+                <div class="main-button wow fadeInUp" data-wow-delay=".5s">
+                    <a href="<?= url('blog') ?>"> <span class="theme-btn"> See All </span><span class="arrow-btn"><i
+                                class="fa-solid fa-turn-up"></i></span></a>
+                </div>
 
-            <div class="main-button wow fadeInUp" data-wow-delay=".5s">
-                <a href="<?= url('blog') ?>"> <span class="theme-btn"> See All </span><span class="arrow-btn"><i
-                            class="fa-solid fa-turn-up"></i></span></a>
             </div>
-
         </div>
-    </div>
-    <div class="container">
-        <div class="row g-4">
-            <?php foreach ($homeBlogs as $hblog): ?>
-                <div class="col-md-6 col-12">
-                    <div class="news-standard-wrapper h-100" style="background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
-                        <div class="news-standard-items row">
-                            <div class="col-12">
-                                <div class="thumb">
-                                    <img src="<?= htmlspecialchars(get_blog_image_url($hblog['featured_image'])) ?>" 
-                                         alt="<?= htmlspecialchars($hblog['title']) ?>"
-                                         style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;">
+        <div class="container">
+            <div class="row g-4">
+                <?php foreach ($homeBlogs as $hblog): ?>
+                    <div class="col-md-6 col-12">
+                        <div class="news-standard-wrapper h-100"
+                            style="background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+                            <div class="news-standard-items row">
+                                <div class="col-12">
+                                    <div class="thumb">
+                                        <img src="<?= htmlspecialchars(get_blog_image_url($hblog['featured_image'])) ?>"
+                                            alt="<?= htmlspecialchars($hblog['title']) ?>"
+                                            style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;">
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="col-12 d-flex align-items-center mt-3">
-                                <div class="content text-content-right w-100">
-                                    <p>
-                                        <small><i class="fa-regular fa-calendar-days me-1"></i> <?= date('F j, Y', strtotime($hblog['published_at'] ?? $hblog['created_at'])) ?></small>
-                                        <?php if (!empty($hblog['category_name'])): ?>
-                                            <span class="badge bg-secondary ms-2"><?= htmlspecialchars($hblog['category_name']) ?></span>
-                                        <?php endif; ?>
-                                    </p>
-                                    <h3 style="font-size: 20px; color: #222;"><?= htmlspecialchars($hblog['title']) ?></h3>
-                                    <?php if (!empty($hblog['short_description'])): ?>
-                                        <p class="text-muted mt-2 mb-3" style="font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
-                                            <?= htmlspecialchars($hblog['short_description']) ?>
+                                <div class="col-12 d-flex align-items-center mt-3">
+                                    <div class="content text-content-right w-100">
+                                        <p>
+                                            <small><i class="fa-regular fa-calendar-days me-1"></i>
+                                                <?= date('F j, Y', strtotime($hblog['published_at'] ?? $hblog['created_at'])) ?></small>
+                                            <?php if (!empty($hblog['category_name'])): ?>
+                                                <span
+                                                    class="badge bg-secondary ms-2"><?= htmlspecialchars($hblog['category_name']) ?></span>
+                                            <?php endif; ?>
                                         </p>
-                                    <?php endif; ?>
-                                    <a href="<?= url('blog-detail/' . urlencode($hblog['slug'])) ?>" class="theme-btn mt-2">See Details</a>
+                                        <h3 style="font-size: 20px; color: #222;"><?= htmlspecialchars($hblog['title']) ?></h3>
+                                        <?php if (!empty($hblog['short_description'])): ?>
+                                            <p class="text-muted mt-2 mb-3"
+                                                style="font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+                                                <?= htmlspecialchars($hblog['short_description']) ?>
+                                            </p>
+                                        <?php endif; ?>
+                                        <a href="<?= url('blog-detail/' . urlencode($hblog['slug'])) ?>"
+                                            class="theme-btn mt-2">See Details</a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </div>
-            <?php endforeach; ?>
+                <?php endforeach; ?>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
 
 
@@ -2528,39 +2359,37 @@ if (isset($pdo) && $pdo) {
 
 <!-- Counter Animation Script -->
 <script>
-    document.addEventListener("DOMContentLoaded", () => {
-        const counters = document.querySelectorAll(".counter");
+    // document.addEventListener("DOMContentLoaded", () => {
+    //     const counters = document.querySelectorAll(".counter");
+    //     const observer = new IntersectionObserver((entries, observer) => {
+    //         entries.forEach(entry => {
+    //             if (entry.isIntersecting) {
+    //                 const counter = entry.target;
+    //                 const target = +counter.getAttribute("data-target");
+    //                 const duration = 2000;
+    //                 const increment = target / (duration / 16);
 
-        // Trigger counter animation when visible in viewport
-        const observer = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const counter = entry.target;
-                    const target = +counter.getAttribute("data-target");
-                    const duration = 2000;
-                    const increment = target / (duration / 16);
+    //                 let currentCount = 0;
+    //                 const updateCounter = () => {
+    //                     currentCount += increment;
+    //                     if (currentCount < target) {
+    //                         counter.innerText = Math.ceil(currentCount);
+    //                         setTimeout(updateCounter, 16);
+    //                     } else {
+    //                         counter.innerText = target;
+    //                     }
+    //                 };
 
-                    let currentCount = 0;
-                    const updateCounter = () => {
-                        currentCount += increment;
-                        if (currentCount < target) {
-                            counter.innerText = Math.ceil(currentCount);
-                            setTimeout(updateCounter, 16);
-                        } else {
-                            counter.innerText = target;
-                        }
-                    };
+    //                 updateCounter();
+    //                 observer.unobserve(counter);
+    //             }
+    //         });
+    //     }, { threshold: 0.5 });
 
-                    updateCounter();
-                    observer.unobserve(counter);
-                }
-            });
-        }, { threshold: 0.5 });
-
-        counters.forEach(counter => {
-            observer.observe(counter);
-        });
-    });
+    //     counters.forEach(counter => {
+    //         observer.observe(counter);
+    //     });
+    // });
 
 
 

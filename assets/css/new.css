@@ -6545,3 +6545,180 @@ div#customsoftware-case-study
 .single-news-post .blog-content-body a {
   color: #0d6efd;
 }
+
+/* Portfolio Cards (#portfolio in project.php) */
+section#portfolio.news-section .news-box-items .news-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 18px 20px;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+section#portfolio .project-card-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.25px;
+  color: var(--theme, #a5110d);
+  background: rgba(165, 17, 13, 0.08);
+  border: 1px solid rgba(165, 17, 13, 0.16);
+  padding: 4px 10px;
+  border-radius: 50px;
+  line-height: 1.2;
+}
+
+section#portfolio .news-box-items .news-content h5.project-card-title {
+  margin: 0;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 700;
+  color: #17012c;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+section#portfolio .news-box-items .news-content h5.project-card-title:hover {
+  color: var(--theme, #a5110d);
+}
+
+section#portfolio .project-card-tech {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+section#portfolio .project-card-tech .tech-badge {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  font-size: 11px;
+  font-weight: 500;
+  color: #3d4451;
+  background-color: #f3f5f8;
+  border: 1px solid #e2e6ed;
+  padding: 3px 9px;
+  border-radius: 50px;
+  line-height: 1.3;
+  transform: none;
+  box-shadow: none;
+}
+
+section#portfolio .project-card-tech .tech-badge:hover {
+  background-color: #e9edf3;
+  color: #17012c;
+  transform: none;
+  box-shadow: none;
+}
+
+section#portfolio .project-card-footer {
+  margin-top: auto;
+  width: 100%;
+  padding-top: 12px;
+  border-top: 1px solid #eceef2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+section#portfolio .project-live-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--theme, #a5110d);
+  border: 1px solid var(--theme, #a5110d);
+  padding: 6px 12px;
+  border-radius: 6px;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+section#portfolio .project-live-link:hover {
+  opacity: 0.9;
+}
+
+section#portfolio .project-live-link[href=""],
+section#portfolio .project-live-link[href="#"] {
+  color: #6c757d;
+  background-color: #f3f5f8;
+  border: 1px dashed #cfd5df;
+  cursor: default;
+  opacity: 0.9;
+}
+
+section#portfolio .project-details-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 600;
+  color: #17012c;
+  background-color: rgba(23, 1, 44, 0.05);
+  padding: 6px 12px;
+  border-radius: 6px;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+section#portfolio .project-details-link:hover {
+  color: #ffffff;
+  background-color: var(--theme, #a5110d);
+}
+
+@media (max-width: 991px) {
+  section#portfolio.news-section .news-box-items .news-image {
+    height: 220px;
+  }
+
+  section#portfolio.news-section .news-box-items .news-content {
+    padding: 16px;
+    gap: 8px;
+  }
+
+  section#portfolio .news-box-items .news-content h5.project-card-title {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 575px) {
+  section#portfolio.news-section .news-box-items .news-image {
+    height: 200px;
+  }
+
+  section#portfolio.news-section .news-box-items .news-content {
+    padding: 15px;
+  }
+
+  section#portfolio .project-card-category {
+    font-size: 10.5px;
+    padding: 3px 9px;
+  }
+
+  section#portfolio .project-card-tech .tech-badge {
+    font-size: 10.5px;
+    padding: 3px 8px;
+  }
+
+  section#portfolio .project-live-link,
+  section#portfolio .project-details-link {
+    font-size: 11.5px;
+    padding: 5px 10px;
+  }
+}

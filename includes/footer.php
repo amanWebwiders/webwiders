@@ -165,7 +165,8 @@ if (!defined('ASSETS_URL')) {
                 <div class="col-6 col-md-4 col-lg-2">
                     <div class="platform-card">
                         <!-- Replace src with your image path -->
-                        <img src="<?php echo asset('img/freelancer-logo.png'); ?>" alt="reelancer" class="platform-logo">
+                        <img src="<?php echo asset('img/freelancer-logo.png'); ?>" alt="reelancer"
+                            class="platform-logo">
                         <div class="stars">
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
@@ -192,10 +193,12 @@ if (!defined('ASSETS_URL')) {
                 </div>
 
                 <!-- DesignRush -->
-                <a href="https://www.designrush.com/agency/software-development/in" class="col-6 col-md-4 col-lg-2" target="_blank">
+                <a href="https://www.designrush.com/agency/software-development/in" class="col-6 col-md-4 col-lg-2"
+                    target="_blank">
                     <div class="platform-card">
                         <!-- Replace src with your image path -->
-                        <img src="<?php echo asset('img/designrush-logo.png'); ?>" alt="DesignRush" class="platform-logo">
+                        <img src="<?php echo asset('img/designrush-logo.png'); ?>" alt="DesignRush"
+                            class="platform-logo">
                         <p>As seen on DesignRush</p>
                         <div class="stars">
                             <i class="fa-solid fa-star"></i>
@@ -243,7 +246,7 @@ if (!defined('ASSETS_URL')) {
     <div class="footer-bottom">
         <div class="container">
             <div class="footer-wrapper d-flex align-items-center justify-content-between">
-                <p class="wow fadeInLeft color-2 copyright-text" data-wow-delay=".3s">
+                <p class="wow fadeInLeft color-2 copyright-text text-light" data-wow-delay=".3s">
                     © Copyright 2026 Webwiders Software Solutions. All Rights Reserved.
                 </p>
                 <ul class="footer-menu wow fadeInRight" data-wow-delay=".5s">

@@ -44,7 +44,7 @@ if (!defined('BASE_URL')) {
     <!--<< Main.css >>-->
     <link rel="stylesheet" href="<?php echo asset('/css/main.css'); ?>">
     <!--<< New.css >>-->
-    <link rel="stylesheet" href="<?php echo asset('/css/new.css'); ?>">
+    <link rel="stylesheet" href="<?php echo asset('/css/new.css'); ?>?v=<?php echo filemtime(BASE_PATH . 'assets/css/new.css'); ?>">
     <!--<< responsive.css >>-->
     <link rel="stylesheet" href="<?php echo asset('/css/responsive.css'); ?>">
     <!-- Make relative URLs resolve correctly -->
@@ -86,10 +86,9 @@ if (!defined('BASE_URL')) {
                             </button>
                         </div>
                     </div>
-                    <p class="text d-none d-xl-block">
-                        Nullam dignissim, ante scelerisque the is euismod fermentum odio sem semper the is erat, a
-                        feugiat leo urna eget eros. Duis Aenean a imperdiet risus.
-                    </p>
+                    <!-- <p class="text d- none d-xl-block">
+                        Web, Mobile & Software Development — 500+ projects delivered across 25+ countries.
+                    </p> -->
                     <div class="mobile-menu fix mb-3"></div>
                     <div class="offcanvas__contact">
                         <h4>Contact Info</h4>
@@ -133,22 +132,12 @@ if (!defined('BASE_URL')) {
                                             info@webwiders.com</span></a>
                                 </div>
                             </li>
-
-                            <li class="d-flex align-items-center">
-                                <div class="offcanvas__contact-icon mr-15">
-                                    <i class="fal fa-envelope"></i>
-                                </div>
-                                <div class="offcanvas__contact-text">
-                                    <a href="mailto:info@webwiders.com"><span class="mailto:info@example.com">
-                                            info@webwiders.com</span></a>
-                                </div>
-                            </li>
                             <li class="d-flex align-items-center">
                                 <div class="offcanvas__contact-icon mr-15">
                                     <i class="fal fa-clock"></i>
                                 </div>
                                 <div class="offcanvas__contact-text">
-                                    <a target="_blank" href="#">Mod-friday, 09am -05pm</a>
+                                    <a target="_blank" href="#">Mon-friday, 09am -05pm</a>
                                 </div>
                             </li>
                             <li class="d-flex align-items-center">
