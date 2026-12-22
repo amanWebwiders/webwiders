@@ -172,7 +172,7 @@
             <div class="col-lg-6 col-md-6">
                 <div class="case-studies-card-items mt-0">
                     <div class="thumb">
-                        <img decoding="async" src="assets/images/portfolio/misy-app.png" alt="Misy Ride Booking Platform">
+                        <img decoding="async" src="assets/img/misy-product.jpg" alt="Misy Ride Booking Platform">
                     </div>
                     <div class="content">
                         <div class="title">
@@ -206,7 +206,7 @@
             <div class="col-lg-6 col-md-6">
                 <div class="case-studies-card-items mt-0">
                     <div class="thumb">
-                        <img decoding="async" src="assets/images/portfolio/sidelick-app.png" alt="Sidelick Pet Care App">
+                        <img decoding="async" src="assets/img/sidelick-product.jpg" alt="Sidelick Pet Care App">
                     </div>
                     <div class="content">
                         <div class="title">
