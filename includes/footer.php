@@ -75,6 +75,12 @@ if (!defined('ASSETS_URL')) {
                                 </a>
                             </li>
                             <li>
+                                <a href="<?= url('ai-app-rescue') ?>">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                    AI App Rescue
+                                </a>
+                            </li>
+                            <li>
                                 <a href="<?= url('contact') ?>">
                                     <i class="fa-solid fa-chevron-right"></i>
                                     Contact Us

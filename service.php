@@ -35,6 +35,21 @@
     <div class="container">
         <div class="row">
 
+            <!-- ================= AI APP RESCUE ================= -->
+
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp">
+                <div class="service-box-items">
+                    <div class="icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <div class="content">
+                        <h4><a href="<?php echo url('ai-app-rescue'); ?>">AI App Rescue</a></h4>
+                        <p>Built your app with Lovable, Claude or Cursor and stuck at launch? We pick up your existing code, fix it, finish it and launch it.</p>
+                        <a href="<?php echo url('ai-app-rescue'); ?>" class="link-btn">
+                            Read More <i class="fa-solid fa-arrow-right-long"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
             <!-- ================= MOBILE APP DEVELOPMENT ================= -->
 
             <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp">

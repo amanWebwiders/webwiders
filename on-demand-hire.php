@@ -1,16 +1,95 @@
 <?php include 'includes/header.php'; ?>
 
 <style>
-    .feature-box-items .content h3 {
+    #on-demand-hire .feature-box-items .content h3 {
         margin-bottom: 0px !important;
         padding-bottom: 10px !important;
     }
-    .section-heading {
+    #on-demand-hire .section-heading {
         margin-bottom: 20px;
+    }
+
+    /* Fix full-width sections, card spacing, and hover color contrast */
+    #on-demand-hire .new_contant-1 .new-section {
+        width: 100%;
+        padding: 64px 0 !important;
+    }
+
+    #on-demand-hire .new_contant-1 .row.new-right-box {
+        overflow-y: visible;
+        max-height: none;
+        row-gap: 16px;
+        margin-top: 16px;
+    }
+
+    #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items {
+        margin-top: 0;
+        padding: 22px 24px;
+        background-color: #ffffff;
+        border: 1px solid #e4e6ec;
+        border-left: 4px solid var(--theme, #A5110D);
+        border-radius: 16px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+        transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items.new-box2 {
+        background-color: #f7f7f9;
+    }
+
+    #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items .content h3 {
+        color: #17012c;
+        font-size: 20px;
+        font-weight: 700;
+        transition: color 0.2s ease;
+    }
+
+    #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items .content p {
+        color: #504E4E;
+        margin-bottom: 0;
+        transition: color 0.2s ease;
+    }
+
+    #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items:hover {
+        transform: translateY(-4px);
+        background-color: var(--theme, #A5110D);
+        border-color: var(--theme, #A5110D);
+        box-shadow: 0 12px 28px rgba(165, 17, 13, 0.22) !important;
+    }
+
+    #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items:hover .content h3,
+    #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items:hover .content p {
+        color: #ffffff;
+    }
+
+    #on-demand-hire .new_contant-1 .feature-box-items.it-box {
+        background-color: #f8f8fa;
+        border: 1px solid #eceef2;
+        border-radius: 16px;
+        box-shadow: none;
+    }
+
+    #on-demand-hire .new_contant-1 .feature-box-items.it-box:hover {
+        background-color: #f8f8fa;
+        border-color: #d9dde6;
+    }
+
+    @media (max-width: 767px) {
+        #on-demand-hire .new_contant-1 .new-section {
+            padding: 44px 0 !important;
+        }
+
+        #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items {
+            padding: 18px;
+        }
+
+        #on-demand-hire .new_contant-1 .row.new-right-box .feature-box-items .content h3 {
+            font-size: 18px;
+        }
     }
 </style>
 
-<div class="contain-wrapp paddingbot-clear new_contant-1">
+<div class="contain-wrapp paddingbot-clear new_contant-1" id="on-demand-hire">
     <div class="container">
         <div class="row">
             <div class="section-heading mb-5">
@@ -21,6 +100,7 @@
                 <p class="lead">Scale up Your IT Development team with hiring Remote IT Developer On Contract Basis</p>
             </div>
         </div>
+    </div>
 
         <!-- it staff Start -->
         <section class="about-section fix section-padding mt-0 new-section" style="background: #f0eeee">
@@ -28,7 +108,7 @@
                     <div class="about-wrapper">
                         <div class="row g-4">
                             <div class="section-heading">
-                                    <h2 class="mainhade line-heading">IT Staff A</span>ugmentation</h2>
+                                    <h2 class="mainhade line-heading">IT Staff Augmentation</h2>
                             </div>
                             <div class="col-lg-6">
                                 <div class="about-content">
@@ -648,7 +728,6 @@
         </section>
 
         <!-- FAQ's End-->
-    </div>
 </div>
 
 

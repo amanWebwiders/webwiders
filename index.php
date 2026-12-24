@@ -396,6 +396,27 @@
             </div>
         </div>
         <div class="row g-4">
+            <!-- Service Card: AI App Rescue -->
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <a href="<?= url('ai-app-rescue') ?>" class="d-block text-decoration-none h-100" style="color: inherit;">
+                    <div class="service-card-items h-100">
+                        <h3 class="title">
+                            <p>
+                                AI App <br> Rescue
+                            </p>
+                        </h3>
+                        <div class="custom-service-icon-wrapper">
+                            <i class="fa-solid fa-screwdriver-wrench custom-service-icon"></i>
+                        </div>
+                        <div class="content">
+                            <p>
+                                We finish, fix and launch apps built with AI tools like Lovable, Claude and Cursor.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
             <!-- Service Card 1 -->
             <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".2s">
                 <div class="service-card-items h-100">

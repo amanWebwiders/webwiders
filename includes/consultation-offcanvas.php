@@ -18,28 +18,34 @@
             <div class="row g-3">
                 <!-- Name -->
                 <div class="col-md-6">
-                    <input type="text" name="first_name" class="form-control bg-white py-2" placeholder="First Name*" required>
+                    <input type="text" name="first_name" class="form-control bg-white py-2" placeholder="First Name*"
+                        required>
                 </div>
                 <div class="col-md-6">
-                    <input type="text" name="last_name" class="form-control bg-white py-2" placeholder="Last Name*" required>
+                    <input type="text" name="last_name" class="form-control bg-white py-2" placeholder="Last Name*"
+                        required>
                 </div>
 
                 <!-- Contact & Company -->
                 <div class="col-md-6">
-                    <input type="email" name="email" class="form-control bg-white py-2" placeholder="Work Email*" required>
+                    <input type="email" name="email" class="form-control bg-white py-2" placeholder="Work Email*"
+                        required>
                 </div>
                 <div class="col-md-6">
-                    <input type="tel" name="phone" class="form-control bg-white py-2" placeholder="Phone Number*" required>
+                    <input type="tel" name="phone" class="form-control bg-white py-2" placeholder="Phone Number*"
+                        required>
                 </div>
 
                 <div class="col-12">
-                    <input type="text" name="company" class="form-control bg-white py-2" placeholder="Company Name*" required>
+                    <input type="text" name="company" class="form-control bg-white py-2" placeholder="Company Name*"
+                        required>
                 </div>
 
                 <!-- Consultation Specifics -->
                 <div class="col-12">
                     <select name="primary_goal" class="form-select bg-white text-muted py-2">
                         <option value="" selected disabled>What is your primary goal?*</option>
+                        <option value="AI App Rescue">AI App Rescue</option>
                         <option value="Optimize current operations">Optimize current operations</option>
                         <option value="New software implementation">New software implementation</option>
                         <option value="System integration & APIs">System integration & APIs</option>
@@ -49,7 +55,8 @@
 
                 <!-- Date & Time Picker -->
                 <div class="col-md-6">
-                    <input type="date" name="preferred_date" class="form-control bg-white py-2 text-muted" required min="<?= date('Y-m-d') ?>" title="Preferred Date">
+                    <input type="date" name="preferred_date" class="form-control bg-white py-2 text-muted" required
+                        min="<?= date('Y-m-d') ?>" title="Preferred Date">
                 </div>
                 <div class="col-md-6">
                     <select name="preferred_time" class="form-select bg-white text-muted py-2">
@@ -61,14 +68,17 @@
 
                 <!-- Message -->
                 <div class="col-12">
-                    <textarea name="message" class="form-control bg-white" rows="3" placeholder="Briefly describe what you'd like to discuss..."></textarea>
+                    <textarea name="message" class="form-control bg-white" rows="3"
+                        placeholder="Briefly describe what you'd like to discuss..."></textarea>
                 </div>
 
                 <?php render_captcha_html(); ?>
 
                 <!-- Submit Button -->
                 <div class="col-12 text-center mt-4">
-                    <button type="submit" class="btn fw-bold px-5 py-2 w-100" style="background-color: var(--primary-red, #ff0000); color: white; border-radius: 25px;">BOOK MY SESSION</button>
+                    <button type="submit" class="btn fw-bold px-5 py-2 w-100"
+                        style="background-color: var(--primary-red, #ff0000); color: white; border-radius: 25px;">BOOK
+                        MY SESSION</button>
                 </div>
 
                 <div class="col-12 text-center mt-2">
