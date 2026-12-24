@@ -104,7 +104,8 @@
                             <span class="tech-badge">Google Maps</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.misy.rider&amp;hl=en" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.misy.rider&amp;hl=en"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -142,7 +143,8 @@
                             <span class="tech-badge">Google Maps</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.sidelick.app.sidelick&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.sidelick.app.sidelick&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -180,7 +182,8 @@
                             <span class="tech-badge">Payment Gateway</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.ndila.bodaboda.rides&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.ndila.bodaboda.rides&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -203,7 +206,8 @@
                             data-tags="Logistics &amp; Supply Chain, Fleet Management, Freight Tracking, Transport Hub, Mobile Development"
                             data-about="Supplr Transport Hub is an enterprise freight and supply chain mobile application designed to streamline bulk material transport, dispatch coordination, and fleet operations for suppliers, purchasers, and logistics providers. The platform centralizes multi-party freight operations, bridging industrial suppliers with commercial transporters to manage heavy cargo shipments with end-to-end transparency. The solution covers the complete shipping lifecycle—from initial freight order creation and bulk tonnage tracking to live trip dispatches, milestone updates, and transporter billing settlements. With built-in vehicle compliance checks and structured transit status logging, Supplr eliminates manual coordination delays, minimizes paperwork in freight yards, and provides stakeholders with real-time operational oversight across road transport networks."
                             data-features="<strong>Role-Based Supplier &amp; Purchaser Dashboard:</strong> Personalized command center showing order summaries, pending payments, active sellers, and quick-action shortcuts for creating orders and scheduling trips.|<strong>Step-by-Step Trip Dispatch &amp; Transit Logging:</strong> Milestone tracking system allowing yard operators and drivers to record dispatch timestamps, gate pass numbers, current check-in locations, and shipment transition states (Accepted, Loaded, Dispatched, In Transit).|<strong>Fleet Compliance &amp; Vehicle Document Tracking:</strong> Dedicated fleet directory indexing truck registration numbers, body types (e.g., Tipper, Open Body), tonnage capacity (MT), and color-coded status badges for vehicle fitness and insurance validity.|<strong>Bulk Material Order Management:</strong> Tracking dashboard for active consignments categorizing industrial materials (e.g., Fuel, Limestone, Coal) with exact metric tonnage (MT) and origin-to-destination routes.|<strong>Freight Payments &amp; Financial Ledger:</strong> Integrated transport accounts module displaying detailed payout logs, settlement statuses (Paid, Processing, Pending), and invoice balances per logistics vendor.|<strong>Search, Filtering &amp; Quick Actions:</strong> Multi-variable search allowing users to filter shipments and trucks by registration number, logistics partner, route, or document expiration status.|<strong>Compliance Alerting System:</strong> Automated warning banners identifying upcoming document renewals and expired permits to prevent transport downtime and regulatory fines.|<strong>Yard-Ready Mobile Interface:</strong> Clean, high-contrast mobile layout optimized for fast data entry in industrial dispatch yards, weighing bridges, and transport offices."
-                            data-tools="Flutter, Firebase, REST APIs, Geolocation" data-img="assets/images/portfolio/Supplier.png">
+                            data-tools="Flutter, Firebase, REST APIs, Geolocation"
+                            data-img="assets/images/portfolio/Supplier.png">
                             <img src="assets/images/portfolio/Supplier.png"
                                 alt="Supplr – Transport Hub &amp; Logistics Management Platform">
                         </a>
@@ -239,7 +243,8 @@
                             data-tags="On-Demand Services, Personal Security, Mobile App, Real-Time Messaging, Booking Platform"
                             data-about="GuardUp is an on-demand personal security and close-protection mobile application designed to connect individuals, VIPs, executives, and event organizers with certified, professional security officers. The platform eliminates the friction of traditional private security hiring by providing an intuitive, transparent marketplace where users can discover vetted protection specialists, review tactical credentials, and schedule security details tailored to their itinerary. The mobile solution features an end-to-end booking lifecycle, including verified officer discovery, real-time availability checking, transparent hourly pricing calculation, and direct in-app client-to-guard communication. Designed with a dark, gold-accented executive aesthetic, GuardUp delivers a seamless user experience that prioritizes reliability, immediate operational readiness, and client confidentiality."
                             data-features="<strong>Vetted Bodyguard Directory:</strong> Search and browse verified protection personnel with transparent hourly rates, client satisfaction ratings, and skill tags.|<strong>Comprehensive Officer Profiles:</strong> In-depth profiles displaying tactical certifications, years of active experience, verification badges, biographical summaries, and verified client reviews.|<strong>Flexible On-Demand Booking Engine:</strong> Schedule details by selecting dates, customized time windows, and shift durations (e.g., 2, 4, or 8+ hours) with instant pricing calculation.|<strong>Secure In-App Direct Chat:</strong> Integrated real-time messaging channel enabling secure coordination, briefing, and status updates between clients and assigned security officers.|<strong>Centralized Booking Management:</strong> Multi-tab dashboard tracking active assignments across Upcoming, Completed, and Pending security requests.|<strong>Dynamic Search &amp; Filtering:</strong> Filter guards quickly by operative name, tactical specialization, experience tier, and real-time availability.|<strong>Transparent Pricing &amp; Cost Breakdown:</strong> Real-time fee breakdowns detailing base hourly rates, service fees, and total checkout amounts prior to booking confirmation.|<strong>Executive Dark-Mode Interface:</strong> High-contrast luxury UI crafted for optimal night visibility, discretion, and intuitive mobile interaction."
-                            data-tools="Flutter, Firebase, Real-Time Chat, REST APIs" data-img="assets/images/portfolio/bodyguard_new.png">
+                            data-tools="Flutter, Firebase, Real-Time Chat, REST APIs"
+                            data-img="assets/images/portfolio/bodyguard_new.png">
                             <img src="assets/images/portfolio/bodyguard_new.png"
                                 alt="GuardUp – Personal Protection &amp; Security Platform">
                         </a>
@@ -248,7 +253,8 @@
                         <span class="project-card-category">
                             <i class="fa-solid fa-mobile-screen-button"></i> Mobile Development
                         </span>
-                        <h5 class="project-card-title">GuardUp – On-Demand Personal Protection &amp; Security Platform</h5>
+                        <h5 class="project-card-title">GuardUp – On-Demand Personal Protection &amp; Security Platform
+                        </h5>
                         <div class="project-card-tech">
                             <span class="tech-badge">Flutter</span>
                             <span class="tech-badge">Firebase</span>
@@ -310,7 +316,8 @@
                             data-category="Mobile Development" data-tags="AI, Therapy, Health"
                             data-about="Meet Zane is your personal AI companion designed to help you reflect, heal, and grow. Built with care, compassion, and advanced psychology-based technology, Meet Zane bridges the gap between traditional therapy and self-understanding — giving you the space to talk, think, and believe in your own worth again. Whether you’re processing stress, exploring emotions, or simply needing to feel heard, Meet Zane listens — judgment-free, 24/7."
                             data-features="How it works|You simply talk. Meet Zane listens.|Through intelligent conversation, it identifies what kind of support you might benefit from — drawing from techniques across CBT, ACT, mindfulness, emotional regulation, and more than ten therapeutic frameworks."
-                            data-tools="Flutter, Node.js, AI / LLM, Cloud Backend" data-img="assets/images/portfolio/meet-zane-app.png">
+                            data-tools="Flutter, Node.js, AI / LLM, Cloud Backend"
+                            data-img="assets/images/portfolio/meet-zane-app.png">
                             <img src="assets/images/portfolio/meet-zane-app.png" alt="Meet Zane App">
                         </a>
                     </div>
@@ -326,7 +333,8 @@
                             <span class="tech-badge">Cloud Backend</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.meetzane.app&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.meetzane.app&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -346,7 +354,8 @@
                             data-category="Mobile Development" data-tags="Travel, Social, Companion"
                             data-about="Meet HerStay — the women-first travel and accommodation platform designed to help female travelers connect, stay, and explore the world more safely, affordably, and socially. Whether you’re planning a solo adventure, searching for a travel companion, looking to split accommodations, or hoping to meet like-minded women around the world, HerStay helps create trusted travel connections through a community-centered experience built specifically for women. Designed for modern female travelers, digital nomads, students, remote workers, and explorers, HerStay combines social connection with practical travel planning in one elegant platform."
                             data-features="HerStay makes it easier to:|Connect with compatible female travelers|Find shared accommodations and travel stays|Match based on destination, travel style, budget, and interests|Communicate securely through in-app messaging|Build trusted connections before your trip|Travel more confidently with community-focused safety features"
-                            data-tools="Flutter, Node.js, Express.js, MongoDB, AWS" data-img="assets/images/portfolio/her-stay.png">
+                            data-tools="Flutter, Node.js, Express.js, MongoDB, AWS"
+                            data-img="assets/images/portfolio/her-stay.png">
                             <img src="assets/images/portfolio/her-stay.png" alt="HerStay App">
                         </a>
                     </div>
@@ -362,7 +371,8 @@
                             <span class="tech-badge">MongoDB</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.herstay.travel&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.herstay.travel&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -381,7 +391,8 @@
                             data-bs-target="#projectOffcanvas" data-title="Velvet Dating Application"
                             data-category="Mobile Development" data-tags="Dating, Social"
                             data-about="This app is a modern mobile dating platform built to help users connect faster and more meaningfully through location-based discovery, smart matching, and premium visibility features. Developed as a high-performance cross-platform mobile application, it leverages React Native to deliver a seamless, native-like experience across both Android and iOS devices. The platform offers flexible discovery options, allowing users to browse nearby profiles in a clean grid layout or switch to an interactive real-time map. This hybrid mobile app experience enables users to explore connections as they happen. Each profile displays essential details such as photos, age, and match percentage, making interactions fast and intuitive with simple swipe-based actions. To enhance visibility and engagement, the app includes a powerful Boost feature. When activated, Boost places a user’s profile at the top of the Explore feed and Map view for 30 minutes, significantly increasing profile exposure, likes, and ma"
-                            data-features="" data-tools="React Native, Firebase, Google Maps, REST APIs" data-img="assets/images/portfolio/velvet-dating.png">
+                            data-features="" data-tools="React Native, Firebase, Google Maps, REST APIs"
+                            data-img="assets/images/portfolio/velvet-dating.png">
                             <img src="assets/images/portfolio/velvet-dating.png" alt="Velvet Dating">
                         </a>
                     </div>
@@ -397,7 +408,8 @@
                             <span class="tech-badge">REST APIs</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=app.velvetdate" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=app.velvetdate" target="_blank"
+                                rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -417,7 +429,8 @@
                             data-category="Mobile Development" data-tags="Gaming, Mobile App"
                             data-about="Trivia Game Mobile App Development"
                             data-features="Features and User Flow:|Loading Screen Loads user data.|Daily Bounce Popup: Presents 7-day gifts.|Social Offers Popup: Allows users to buy boxes, gold, chests containing gifts.|Navigation Bar:|Home Screen:|User Data: Displays user image, level, medals (from tower duels), and gold.|Settings: Sound settings, connect with Facebook, newsletter, support, terms & conditions, delete account.|Lucky Spin: Spin wheel with gifts; non-premium users watch a non-skippable video ad.|Missions: 4 missions per day.|Piggy Bank: A feature where users can save rewards.|Pick A Prize: Offers a chance to pick a prize.|Special Offers: Displays current special offers.|Events: Lists ongoing events.|Trivia Pass: Monthly pass with premium and free gifts, requires VIP membership.|Ranking: Displays user rankings.|Social Chest: Social feature where chests can be collected.|Play Now: Offers three game modes:|Classic Mode: Turn-based, multiplayer auto-matching.|Daily Challenge: Single-player mode. Tower Duel: Real-"
-                            data-tools="Flutter, Firebase, REST APIs, Ads SDK" data-img="assets/images/portfolio/trivia-game.png">
+                            data-tools="Flutter, Firebase, REST APIs, Ads SDK"
+                            data-img="assets/images/portfolio/trivia-game.png">
                             <img src="assets/images/portfolio/trivia-game.png" alt="Trivia Game">
                         </a>
                     </div>
@@ -441,43 +454,6 @@
                 </div>
             </div>
 
-            <!-- 6. Sidelick -->
-            <div class="col-xl-4 col-lg-6 col-md-6" id="filter-wrapper" data-category="mobile">
-                <div class="news-box-items mt-0">
-                    <div class="news-image wow img-custom-anim-top" data-wow-duration="1.5s" data-wow-delay="0.4s">
-                        <a href="javascript:void(0);" class="open-project-details" data-bs-toggle="offcanvas"
-                            data-bs-target="#projectOffcanvas"
-                            data-title="Sidelick – Pet Sitting & Dog Walking Mobile App"
-                            data-category="Mobile Development" data-tags="Pet Care, On-Demand"
-                            data-about="Sidelick is a cross-platform mobile application that connects pet owners with trusted pet sitters and dog walkers. Developed using Flutter, the app delivers a seamless booking experience, secure payments, real-time communication, and live service updates. It is designed to simplify pet care while providing pet owners with peace of mind through reliable and transparent services."
-                            data-features="Cross-platform support (Android & iOS)|Pet sitter and dog walker discovery|Home boarding, daycare, and drop-in visits|Real-time booking and schedule management|In-app chat and instant notifications|GPS tracking for dog walks|Photo and video updates during services|Secure online payments via Stripe|Ratings and reviews|User-friendly and responsive UI|Built a scalable cross-platform application with a single Flutter codebase.|Implemented real-time booking updates and notifications for a smooth user experience.|Integrated secure payment processing while ensuring reliable transaction handling.|Optimized state management and API synchronization for consistent data across screens.|Enhanced app performance by reducing load times and improving UI responsiveness.|Managed complex booking flows, service availability, and user interactions while maintaining a clean and intuitive interface."
-                            data-tools="Flutter, Firebase, REST APIs, Google Maps, Push Notifications, Stripe"
-                            data-img="assets/images/portfolio/sidelick-app.png">
-                            <img src="assets/images/portfolio/sidelick-app.png" alt="Sidelick App">
-                        </a>
-                    </div>
-                    <div class="news-content">
-                        <span class="project-card-category">
-                            <i class="fa-solid fa-mobile-screen-button"></i> Mobile Development
-                        </span>
-                        <h5 class="project-card-title">Sidelick – Pet Sitting & Dog Walking Mobile App</h5>
-                        <div class="project-card-tech">
-                            <span class="tech-badge">Flutter</span>
-                            <span class="tech-badge">Firebase</span>
-                            <span class="tech-badge">REST APIs</span>
-                            <span class="tech-badge">Google Maps</span>
-                        </div>
-                        <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.sidelick.app.sidelick&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
-                            </a>
-                            <a href="javascript:void(0);" class="project-details-link">
-                                Details <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
             <!-- 7. Mind Therapy -->
             <div class="col-xl-4 col-lg-6 col-md-6" id="filter-wrapper" data-category="web">
@@ -488,7 +464,8 @@
                             data-category="Web Development" data-tags="Healthcare, Therapy, Booking"
                             data-about="A secure mind therapy website designed to help users book appointments with professional therapists easily. The platform supports online therapy sessions, client management, & confidential communication in a trusted digital environment. Built for accessibility &reliability, it improves mental wellness services through a smooth & private online experience."
                             data-features="Secure login & user profiles|Online appointment scheduling|Therapist directory & search|Payment processing & invoices|Documents, resources, & reviews|Privacy & confidentiality controls"
-                            data-tools="HTML5, CSS3, JavaScript, PHP, MySQL" data-img="assets/images/portfolio/mind-therapy.png">
+                            data-tools="HTML5, CSS3, JavaScript, PHP, MySQL"
+                            data-img="assets/images/portfolio/mind-therapy.png">
                             <img src="assets/images/portfolio/mind-therapy.png" alt="Mind Therapy"
                                 class="web-project-img">
                         </a>
@@ -522,7 +499,8 @@
                             data-category="Web Development" data-tags="Corporate, Portfolio"
                             data-about="Get your business website designed to showcase your showroom, services, & expertise in a professional & engaging way. The website helps customers visit your showroom without appointments, schedule one-on-one consultations, & receive expert guidance. Built to highlight your offerings, it improves online visibility, customer trust, &business growth."
                             data-features="Business profile & service pages|Appointment scheduling system|Consultation & inquiry forms|Multilingual content support|Mobile-friendly & responsive design|Contact & location management"
-                            data-tools="HTML5, CSS3, Bootstrap, JavaScript, PHP" data-img="assets/images/portfolio/business-website.png">
+                            data-tools="HTML5, CSS3, Bootstrap, JavaScript, PHP"
+                            data-img="assets/images/portfolio/business-website.png">
                             <img src="assets/images/portfolio/business-website.png" alt="Business Website"
                                 class="web-project-img">
                         </a>
@@ -680,7 +658,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.agreesplit.app&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.agreesplit.app&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -715,7 +694,8 @@
                             <span class="tech-badge">Node.js</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.artista.tours&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.artista.tours&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1267,7 +1247,8 @@
                             <span class="tech-badge">AI APIs</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.amysoftech.ehmr&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.amysoftech.ehmr&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1440,7 +1421,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.suffescom.gogrocery&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.suffescom.gogrocery&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1512,7 +1494,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.j4teens.app&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.j4teens.app&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1549,7 +1532,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.scratchwin.game&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.scratchwin.game&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1621,7 +1605,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.khidmahhome.android&amp;hl=en" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.khidmahhome.android&amp;hl=en"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1659,7 +1644,8 @@
                             <span class="tech-badge">AI APIs</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.loanmeapp.app&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.loanmeapp.app&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1696,7 +1682,8 @@
                             <span class="tech-badge">AI APIs</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.vitalpulse.health&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.vitalpulse.health&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1733,7 +1720,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.astrecode.matbakh&amp;hl=en" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.astrecode.matbakh&amp;hl=en"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1908,7 +1896,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.pilgrim_path_app.pilgrim_path_app&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.pilgrim_path_app.pilgrim_path_app&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -1979,7 +1968,8 @@
                             <span class="tech-badge">Node.js</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.petgram.application&amp;hl=gsw" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.petgram.application&amp;hl=gsw"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -2050,7 +2040,8 @@
                             <span class="tech-badge">Laravel</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.quadsuapp.app&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.quadsuapp.app&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -2088,7 +2079,8 @@
                             <span class="tech-badge">AI APIs</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.careproaihealth.careconnect&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.careproaihealth.careconnect&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -2330,7 +2322,8 @@
                             <span class="tech-badge">Node.js</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.motoride.app&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.motoride.app&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -2437,7 +2430,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.app.simplix&amp;hl=en_IN" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=com.app.simplix&amp;hl=en_IN"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">
@@ -2613,7 +2607,8 @@
                             <span class="tech-badge">Firebase</span>
                         </div>
                         <div class="project-card-footer">
-                            <a href="https://play.google.com/store/apps/details?id=za.co.dmeng.audiocast" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                            <a href="https://play.google.com/store/apps/details?id=za.co.dmeng.audiocast"
+                                target="_blank" rel="noopener noreferrer" class="project-live-link">
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
                             </a>
                             <a href="javascript:void(0);" class="project-details-link">

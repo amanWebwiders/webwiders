@@ -189,7 +189,7 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="4">0</span><br> Continent</h3>
+                        <h3 class="project-text"><span class="counter" data-target="4">4</span><br> Continent</h3>
                     </div>
                 </div>
             </div>
@@ -199,7 +199,7 @@
             <div class=" wow fadeInUp" data-wow-delay=".2s">
                 <div class="value-box-items">
                     <div class="content">
-                        <h3 class="project-text"><span class="counter" data-target="13">0</span><br> Industries</h3>
+                        <h3 class="project-text"><span class="counter" data-target="13">13</span><br> Industries</h3>
                     </div>
                 </div>
             </div>
@@ -398,7 +398,8 @@
         <div class="row g-4">
             <!-- Service Card: AI App Rescue -->
             <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".2s">
-                <a href="<?= url('ai-app-rescue') ?>" class="d-block text-decoration-none h-100" style="color: inherit;">
+                <a href="<?= url('ai-app-rescue') ?>" class="d-block text-decoration-none h-100"
+                    style="color: inherit;">
                     <div class="service-card-items h-100">
                         <h3 class="title">
                             <p>
@@ -701,7 +702,7 @@
                 <div class="service-card-items h-100">
                     <h3 class="title">
                         <p>
-                            10+ Years of <br> Experience
+                            11+ Years of <br> Experience
                         </p>
                     </h3>
                     <div class="custom-service-icon-wrapper">
